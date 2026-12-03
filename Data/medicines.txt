@@ -1131,7 +1131,6 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 026107;026107;110599;Montelukast Sandoz;10 mg;tabletti, kalvopäällysteinen;100;kpl;;montelukasti;0882;1;0;1;1;
 026109;026109;205645;Leqvio;284 mg;injektioneste, liuos, esitäytetty ruisku;284 mg;kpl;;inklisiraani;;1;0;1;1;
 026114;026114;107375;Javlor;25 mg/ml;infuusiokonsentraatti, liuosta varten;10 ml;ml;;vinfluniini;2482;1;0;1;1;
-026121;026121;180500;Quetiapin Medical Valley;200 mg;depottabletti;100;kpl;;ketiapiini;1299;1;0;0;1;2024-06-01
 026127;026127;188743;Orkambi;100 mg / 125 mg;rakeet, annospussi;56 (4 x 14);kpl;;ivakaftori ja lumakaftori;;1;0;1;1;
 026181;026181;8703;Oramorph;20 mg/ml;oraaliliuos;20 ml;ml;;morfiini;;1;0;1;1;
 026192;026192;8701;Oramorph;2 mg/ml;oraaliliuos;100 ml;ml;Pipetti;morfiini;;1;0;1;1;
@@ -4305,7 +4304,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 118072;118072;179024;Amlodipin Orion;10 mg;tabletti;98;kpl;;amlodipiini;0566;1;0;1;1;
 118101;118101;122868;Montelukast Orion;10 mg;tabletti;98;kpl;;montelukasti;0882;1;0;1;1;
 118106;118106;165559;Liprolog KwikPen;200 U/ml;injektioneste, liuos, esitäytetty kynä;5 x 3 ml;ml;;lisproinsuliini;;1;0;1;1;
-118153;118153;174606;Xtandi;40 mg;tabletti, kalvopäällysteinen;112 (4 x 28);kpl;;entsalutamidi;1577;1;0;1;1;
+118153;118153;174606;Xtandi;40 mg;tabletti, kalvopäällysteinen;112;kpl;;entsalutamidi;1577;1;0;1;1;
 118175;118175;173671;CABOMETYX;20 mg;tabletti, kalvopäällysteinen;30;kpl;;kabotsantinibi;;1;0;1;1;
 118183;118183;212821;Pomalidomide Zentiva;2 mg;kapseli, kova;21 x 1;kpl;;pomalidomidi;2842;1;0;0;1;2026-09-15
 118193;118193;169784;Bisoprolol Accord;10 mg;tabletti, kalvopäällysteinen;30;kpl;;bisoprololi;0078;1;0;0;1;2024-04-15
@@ -5287,7 +5286,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 153358;153358;195852;Zolgensma;2 x 10exp13 vektorigenomia/ml;infuusioneste, liuos;2 x 5.5 ml + 9 x 8.3 ml;kpl;;onasemnogeeniabeparvoveekki;;1;0;1;1;
 153363;153363;95392;Coveram;10 mg / 10 mg;tabletti;90;kpl;;perindopriili ja amlodipiini;1972;1;0;1;1;
 153374;153374;95344;Coveram;5 mg / 5 mg;tabletti;30;kpl;;perindopriili ja amlodipiini;1969;1;0;1;1;
-153379;153379;2673;AmBisome liposomal;50 mg;infuusiokuiva-aine, dispersiota varten;10 x 50 mg;kpl;;amfoterisiini;0792;1;0;1;1;
+153379;153379;2673;AmBisome liposomal;50 mg;infuusiokuiva-aine, dispersiota varten;10 x 50 mg;mg;;amfoterisiini;0792;1;0;1;1;
 153385;153385;95348;Coveram;5 mg / 5 mg;tabletti;90;kpl;;perindopriili ja amlodipiini;1969;1;0;1;1;
 153396;153396;95374;Coveram;10 mg / 5 mg;tabletti;30;kpl;;perindopriili ja amlodipiini;1971;1;0;1;1;
 153407;153407;95378;Coveram;10 mg / 5 mg;tabletti;90;kpl;;perindopriili ja amlodipiini;1971;1;0;1;1;
@@ -8315,7 +8314,6 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 429098;429098;31210;Natriumklorid Baxter Viaflo;9 mg/ml;infuusioneste, liuos;20 x 500 ml;ml;;elektrolyytit;1759;1;0;1;1;
 429226;429226;185232;Ambrisentan Accord;10 mg;tabletti, kalvopäällysteinen;30 x 1;kpl;;ambrisentaani;2248;1;0;1;1;
 429287;066820;151937;Kesium;500 mg / 125 mg;purutabletti;96;kpl;;Amoksisilliini ja entsyymi-inhibiittori;;0;1;1;0;
-429305;429305;180507;Quetiapin Medical Valley;300 mg;depottabletti;100;kpl;;ketiapiini;1319;1;0;0;1;2025-06-01
 429356;429356;209739;Entresto;49 mg / 51 mg;tabletti, kalvopäällysteinen;56;kpl;;valsartaani ja sakubitriili;1980;1;0;0;1;
 429374;429374;214929;Lazcluze;240 mg;tabletti, kalvopäällysteinen;28;kpl;;latsertinibi;;1;0;1;1;
 429444;429444;128125;Sildenafil Stada;25 mg;tabletti, kalvopäällysteinen;12;kpl;;sildenafiili;0907;1;0;1;1;
@@ -11534,7 +11532,6 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 542429;542429;203536;Mirtazapin ratiopharm;45 mg;tabletti, kalvopäällysteinen;30;kpl;;mirtatsapiini;0545;1;0;1;1;
 542449;542449;3333;Domosedan vet;10 mg/ml;injektioneste, liuos;20 ml;ml;;Detomidiini;;0;1;1;1;
 542459;542459;199171;Fingolimod Orion;0.5 mg;kapseli, kova;28;kpl;;fingolimodi;1501;1;0;1;1;
-542469;542469;180479;Quetiapin Medical Valley;50 mg;depottabletti;100;kpl;;ketiapiini;1323;1;0;0;1;2026-12-01
 542505;542505;149473;Veloxa vet;150 mg / 144 mg / 50 mg;purutabletti;2;kpl;;Pratsikvanteeli, yhdistelmävalmisteet;;0;1;1;1;
 542507;542507;161027;Xadago;100 mg;tabletti, kalvopäällysteinen;30;kpl;;safinamidi;3115;1;0;1;1;
 542552;542552;201478;CAMZYOS;5 mg;kapseli, kova;28;kpl;;mavakamteeni;;1;0;1;1;

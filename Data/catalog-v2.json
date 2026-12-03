@@ -1,5 +1,5 @@
 {
-  "fimeaSourceDate": "2026-12-02",
+  "fimeaSourceDate": "2026-12-03",
   "records": [
     {
       "atcCode": "",
@@ -25740,28 +25740,6 @@
       "strength": "25 mg/ml",
       "substitutionGroup": "2482",
       "unit": "ml"
-    },
-    {
-      "atcCode": "ketiapiini",
-      "currentNumber": "026121",
-      "device": "",
-      "dosageForm": "depottabletti",
-      "identifierType": "1",
-      "isCurrent": true,
-      "isHumanMedicine": true,
-      "isOnMarket": false,
-      "isVeterinaryMedicine": false,
-      "kind": "medicine",
-      "marketRemovalDate": "2024-06-01",
-      "name": "Quetiapin Medical Valley",
-      "number": "026121",
-      "packageIdentifier": "180500",
-      "packageSize": "100",
-      "prescriptionStatus": "",
-      "shortageCovered": true,
-      "strength": "200 mg",
-      "substitutionGroup": "1299",
-      "unit": "kpl"
     },
     {
       "atcCode": "ivakaftori ja lumakaftori",
@@ -95760,7 +95738,7 @@
       "name": "Xtandi",
       "number": "118153",
       "packageIdentifier": "174606",
-      "packageSize": "112 (4 x 28)",
+      "packageSize": "112",
       "prescriptionStatus": "1",
       "shortageCovered": true,
       "strength": "40 mg",
@@ -117413,7 +117391,7 @@
       "shortageCovered": true,
       "strength": "50 mg",
       "substitutionGroup": "0792",
-      "unit": "kpl"
+      "unit": "mg"
     },
     {
       "atcCode": "perindopriili ja amlodipiini",
@@ -184230,26 +184208,26 @@
       "unit": "kpl"
     },
     {
-      "atcCode": "ketiapiini",
+      "atcCode": "",
       "currentNumber": "429305",
       "device": "",
       "dosageForm": "depottabletti",
       "identifierType": "1",
       "isCurrent": true,
       "isHumanMedicine": true,
-      "isOnMarket": false,
+      "isOnMarket": true,
       "isVeterinaryMedicine": false,
       "kind": "1",
-      "marketRemovalDate": "2025-06-01",
-      "name": "Quetiapin Medical Valley",
+      "marketRemovalDate": "",
+      "name": "QUETIAPIN MEDICAL VALLEY",
       "number": "429305",
-      "packageIdentifier": "180507",
-      "packageSize": "100",
+      "packageIdentifier": "",
+      "packageSize": "100 fol",
       "prescriptionStatus": "1",
       "shortageCovered": true,
       "strength": "300 mg",
-      "substitutionGroup": "1319",
-      "unit": "kpl"
+      "substitutionGroup": "",
+      "unit": ""
     },
     {
       "atcCode": "valsartaani ja sakubitriili",
@@ -255312,26 +255290,26 @@
       "unit": "kpl"
     },
     {
-      "atcCode": "ketiapiini",
+      "atcCode": "",
       "currentNumber": "542469",
       "device": "",
       "dosageForm": "depottabletti",
       "identifierType": "1",
       "isCurrent": true,
       "isHumanMedicine": true,
-      "isOnMarket": false,
+      "isOnMarket": true,
       "isVeterinaryMedicine": false,
       "kind": "1",
-      "marketRemovalDate": "2026-12-01",
-      "name": "Quetiapin Medical Valley",
+      "marketRemovalDate": "",
+      "name": "QUETIAPIN MEDICAL VALLEY",
       "number": "542469",
-      "packageIdentifier": "180479",
-      "packageSize": "100",
+      "packageIdentifier": "",
+      "packageSize": "100 fol",
       "prescriptionStatus": "1",
       "shortageCovered": true,
       "strength": "50 mg",
-      "substitutionGroup": "1323",
-      "unit": "kpl"
+      "substitutionGroup": "",
+      "unit": ""
     },
     {
       "atcCode": "Pratsikvanteeli, yhdistelmävalmisteet",
