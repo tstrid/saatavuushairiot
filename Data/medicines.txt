@@ -833,7 +833,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 019814;019814;185601;Apidra;100 U/ml;injektioneste, liuos, sylinteriampulli;5 x 3 ml;ml;;glulisinsuliini;;1;0;1;1;
 019819;019819;36381;LITAK;2 mg/ml;injektioneste, liuos;5 ml;ml;;kladribiini;3006;1;0;1;1;
 019874;019874;22897;Calcichew D3 Forte sitruuna;500 mg / 10 mikrog;purutabletti;180;kpl;;Kalsiumin yhdistelmävalmisteet D-vitamiinin ja/tai muiden lääkeaineiden kanssa;0567;1;0;1;1;
-019887;024035;46329;Glucosamin Orion;400 mg;tabletti, kalvopäällysteinen;100;kpl;;glukosamiini;;1;0;1;0;
+019887;024035;46329;Glucosamin Orion;400 mg;tabletti, kalvopäällysteinen;100;kpl;;glukosamiini;;1;0;1;0;2026-12-15
 020027;020027;200979;Migard;2.5 mg;tabletti, kalvopäällysteinen;12;kpl;;frovatriptaani;1500;1;0;0;1;
 020053;020053;200972;Migard;2.5 mg;tabletti, kalvopäällysteinen;6;kpl;;frovatriptaani;1500;1;0;1;1;
 020058;020058;34637;Hypoloc;5 mg;tabletti;30;kpl;;nebivololi;0511;1;0;1;1;
@@ -1030,7 +1030,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 023993;023993;52166;Lansoprazol Krka;30 mg;enterokapseli, kova;98;kpl;;lansopratsoli;0013;1;0;1;1;
 024018;158447;3100;Sinemet;25 mg / 100 mg;tabletti;100;kpl;;levodopa ja dekarboksylaasin estäjä;0342;1;0;1;0;
 024024;024024;66441;Tygacil;50 mg;infuusiokuiva-aine, liuosta varten;10 x 50 mg;kpl;;tigesykliini;1418;1;0;1;1;
-024035;024035;46329;Glucosamin Orion;400 mg;tabletti, kalvopäällysteinen;100;kpl;;glukosamiini;;1;0;1;1;
+024035;024035;46329;Glucosamin Orion;400 mg;tabletti, kalvopäällysteinen;100;kpl;;glukosamiini;;1;0;1;1;2026-12-15
 024056;024056;60349;Durogesic;12 mikrog/tunti;depotlaastari;5;kpl;;fentanyyli;1676;1;0;1;1;2027-04-01
 024112;024112;75721;Carbaglu;200 mg;dispergoituva tabletti;5;kpl;;karglumiinihappo;2013;1;0;1;1;
 024124;525418;72096;Ringer-Acetat Baxter Viaflo;;infuusioneste, liuos;20 x 500 ml;ml;;elektrolyytit;;1;0;1;0;
@@ -1122,7 +1122,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 025906;115516;103114;Oxyratio Depot;10 mg;depottabletti;98;kpl;;oksikodoni;1553;1;0;0;0;2026-08-01
 025917;423373;94171;Thalidomide BMS;50 mg;kapseli, kova;28;kpl;;talidomidi;;1;0;1;0;
 025927;025927;154440;Brintellix;20 mg;tabletti, kalvopäällysteinen;98;kpl;;vortioksetiini;2837;1;0;1;1;
-025942;025942;178251;Inlyta;5 mg;tabletti, kalvopäällysteinen;56;kpl;;aksitinibi;1921;1;0;1;1;
+025942;025942;178251;Inlyta;5 mg;tabletti, kalvopäällysteinen;56;kpl;;aksitinibi;1921;1;0;1;1;2026-12-15
 026000;026000;106000;Easotic;;korvatipat, suspensio;10 ml;ml;;Hydrokortisoni ja mikrobilääkkeet;;0;1;1;1;
 026045;026045;84119;Gliolan;30 mg/ml;jauhe oraaliliuosta varten;1.5 g;kpl;;aminolevuliinihappo;;1;0;1;1;
 026054;026054;7273;Robitussin;20 mg/ml;mikstuura;250 ml;ml;;guaifenesiini;;1;0;0;1;
@@ -1729,7 +1729,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 042627;422323;138378;Pixuvri;29 mg;kuiva-aine välikonsentraatiksi infuusionestettä varten, liuos;29 mg;kpl;;piksantroni;;1;0;0;0;2024-06-12
 042631;042631;111268;Olanzapine Accord;20 mg;tabletti, kalvopäällysteinen;28;kpl;;olantsapiini;1086;1;0;1;1;
 042652;042652;208100;Pegasys;180 mikrog / 0.5 ml;injektioneste, liuos, esitäytetty ruisku;4 x 0.5 ml;annos;;peginterferoni alfa-2a;2481;1;0;1;1;
-042663;042663;149816;Travatan;40 mikrog/ml;silmätipat, liuos;3 x 2.5 ml;ml;;travoprosti;1347;1;0;1;1;
+042663;042663;149816;Travatan;40 mikrog/ml;silmätipat, liuos;3 x 2.5 ml;ml;;travoprosti;1347;1;0;1;1;2026-12-15
 042672;042672;219537;Roclanda;50 mikrog/ml + 200 mikrog/ml;silmätipat, liuos;3 x 2.5 ml;ml;;latanoprosti ja netarsudiili;2923;1;0;1;1;
 042749;042749;184393;Kestox;10 mg;tabletti, kalvopäällysteinen;100;kpl;;ebastiini;1207;1;0;1;1;
 042795;042795;204188;Cifoban;136 mmol/l;infuusioneste, liuos;8 x 1500 ml;ml;;Hemofiltraatit;;1;0;1;1;
@@ -2466,7 +2466,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 064493;064493;6879;Melpax;25 mg;tabletti, kalvopäällysteinen;100;kpl;;melperoni;;1;0;0;1;
 064519;064519;6880;Melpax;50 mg;tabletti, kalvopäällysteinen;100;kpl;;melperoni;;1;0;0;1;
 064547;064547;196578;Mini-Pill;0.35 mg;tabletti;3 x 28;kpl;;noretisteroni;2109;1;0;1;1;
-064570;064570;154160;HYCAMTIN;1 mg;kapseli, kova;10;kpl;;topotekaani;1376;1;0;1;1;
+064570;064570;154160;HYCAMTIN;1 mg;kapseli, kova;10;kpl;;topotekaani;1376;1;0;1;1;2026-12-15
 064585;064585;178457;Tralieve Vet;50 mg/ml;injektioneste, liuos;10 ml;ml;;Tramadoli;;0;1;1;1;
 064634;064634;3241;Tetanusrokote;;injektioneste, suspensio;10 x 0.5 ml;ml;;tetanustoksoidi;;1;0;0;1;
 064698;064698;163367;Piperacillin/Tazobactam Reig Jofre;4 g / 0.5 g;infuusiokuiva-aine, liuosta varten;10 x 4 g / 0.5 g;kpl;;piperasilliini ja beetalaktamaasin estäjä;1773;1;0;1;1;
@@ -3935,7 +3935,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 106132;106132;189453;Ontruzant;420 mg;kuiva-aine välikonsentraatiksi infuusionestettä varten, liuos;420 mg;kpl;;trastutsumabi;2963;1;0;0;1;2025-04-03
 106138;138683;6273;Glucos B. Braun;50 mg/ml;infuusioneste, liuos;20 x 100 ml;ml;;hiilihydraatit;;1;0;1;0;
 106197;106197;228068;Omlyclo;150 mg;injektioneste, liuos, esitäytetty kynä;1 ml;ml;;omalitsumabi;3049;1;0;0;1;
-106210;106210;192125;Donaxyl;10 mg;emätinpuikko, tabletti;6;kpl;;dekvaliini;2281;1;0;1;1;
+106210;106210;192125;Donaxyl;10 mg;emätinpuikko, tabletti;6;kpl;;dekvaliini;2281;1;0;1;1;2026-12-15
 106217;106217;96385;Carboplatin Accord;10 mg/ml;infuusiokonsentraatti, liuosta varten;15 ml;ml;;karboplatiini;1798;1;0;1;1;
 106219;106219;161022;Xadago;50 mg;tabletti, kalvopäällysteinen;30;kpl;;safinamidi;3114;1;0;1;1;
 106263;106263;210431;Salmeterol Orifarm;50 mikrog/annos;inhalaatiojauhe, annosteltu;3 x 60 annosta;annosta;Inhalaattori;salmeteroli;2820;1;0;0;1;
@@ -4044,7 +4044,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 109589;109589;170309;Flushnil;500 mg;tabletti, kalvopäällysteinen;8;kpl;;valasikloviiri;0247;1;0;1;1;
 109597;054335;85189;Oxyratio Depot;40 mg;depottabletti;98;kpl;;oksikodoni;1557;1;0;0;0;2026-12-01
 109612;109612;172568;Imatinib Sandoz;400 mg;tabletti, kalvopäällysteinen;30;kpl;;imatinibi;1400;1;0;1;1;
-109615;460133;85198;Oxyratio Depot;80 mg;depottabletti;98;kpl;;oksikodoni;1559;1;0;1;0;
+109615;460133;85198;Oxyratio Depot;80 mg;depottabletti;98;kpl;;oksikodoni;1559;1;0;1;0;2026-12-15
 109685;109685;176523;Dronbits;525 mg / 504 mg / 175 mg;tabletti;8;kpl;;Pratsikvanteeli, yhdistelmävalmisteet;;0;1;0;1;2025-05-15
 109687;109687;219488;Kinparlev;6 mg / 24 tuntia;depotlaastari;28;kpl;;rotigotiini;2935;1;0;0;1;
 109715;109715;111609;Ondansetron Hameln;2 mg/ml;injektioneste, liuos;10 x 2 ml;ml;;ondansetroni;1753;1;0;1;1;
@@ -4385,7 +4385,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 121141;121141;105822;Conoxia;100 %;lääkkeellinen kaasu, puristettu;2 l;l;;happi;;1;0;1;1;
 121142;121142;208289;Tadalafil STADA Nordic;5 mg;tabletti, kalvopäällysteinen;84 x 1;kpl;;tadalafiili;1549;1;0;1;1;
 121169;121169;193658;Propecia;1 mg;tabletti, kalvopäällysteinen;98;kpl;;finasteridi;2339;1;0;1;1;
-121171;121171;200074;Ikervis;1 mg/ml;Silmätipat, emulsio, kerta-annospakkaus;30 x 0.3 ml;ml;;siklosporiini;2502;1;0;1;1;
+121171;121171;200074;Ikervis;1 mg/ml;Silmätipat, emulsio, kerta-annospakkaus;30 x 0.3 ml;ml;;siklosporiini;2502;1;0;1;1;2026-12-15
 121174;121174;174171;Retacrit;40000 IU/ml;injektioneste, liuos, esitäytetty ruisku;1 ml;ml;;epoetiini;2326;1;0;1;1;
 121226;121226;213018;Coldycin Sitruuna;5 mg/ 1 mg;imeskelytabletti, puristettu;24 x 1;kpl;;klooriheksidiini;2844;1;0;1;1;
 121243;121243;190834;Scatol;3 mg;tabletti;12;kpl;;ivermektiini;2544;1;0;1;1;
@@ -4411,7 +4411,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 122129;122129;196968;TAKHZYRO;300 mg;injektioneste, liuos, esitäytetty ruisku;2 ml;kpl;;lanadelumabi;2474;1;0;1;1;
 122159;122159;205268;Butorgesic vet;10 mg/ml;injektioneste, liuos;5 x 10 ml;ml;;Butorfanoli;;0;1;0;1;2025-10-15
 122200;425338;86844;Hyonate vet;10 mg/ml;injektioneste, liuos;2 x 2 ml;ml;;Hyaluronihappo;;0;1;1;0;
-122212;122212;169170;Benlysta;120 mg;kuiva-aine välikonsentraatiksi infuusionestettä varten, liuos;120 mg;kpl;;belimumabi;1589;1;0;1;1;
+122212;122212;169170;Benlysta;120 mg;kuiva-aine välikonsentraatiksi infuusionestettä varten, liuos;120 mg;kpl;;belimumabi;1589;1;0;1;1;2026-12-15
 122301;122301;77135;Nasofan;50 mikrog/annos;nenäsumute, suspensio;60 annosta;annosta;Annospumppu;flutikasoni;0418;1;0;1;1;
 122332;122332;117658;Candexetil;32 mg;tabletti;98;kpl;;kandesartaani;1185;1;0;1;1;
 122369;122369;140323;Ropivacain Fresenius Kabi;7.5 mg/ml;injektioneste, liuos;5 x 20 ml;ml;;ropivakaiini;3138;1;0;1;1;
@@ -4593,7 +4593,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 128563;128563;42014;Milbemax vet.;16 mg / 40 mg;tabletti, kalvopäällysteinen;50;kpl;;milbemycin oxime, combinations;;0;1;1;1;
 128583;128583;163752;Pregabalin Orion;75 mg;kapseli, kova;14;kpl;;pregabaliini;0866;1;0;1;1;
 128585;128585;42009;Milbemax vet.;4 mg / 10 mg;tabletti, kalvopäällysteinen;20;kpl;;milbemycin oxime, combinations;;0;1;1;1;
-128601;128601;213734;Adempas;1 mg;tabletti, kalvopäällysteinen;84;kpl;;riosiguaatti;2677;1;0;1;1;
+128601;128601;213734;Adempas;1 mg;tabletti, kalvopäällysteinen;84;kpl;;riosiguaatti;2677;1;0;1;1;2026-12-15
 128679;129927;180061;Agomelatine Viatris;25 mg;tabletti, kalvopäällysteinen;98;kpl;;agomelatiini;1107;1;0;1;0;
 128721;128721;165068;Clozapine Accord;100 mg;tabletti;100;kpl;;klotsapiini;0487;1;0;0;1;2026-01-01
 128744;060733;8273;Kaliumklorid Braun;150 mg/ml;infuusiokonsentraatti, liuosta varten;20 x 20 ml;ml;;kaliumkloridi;1763;1;0;1;0;
@@ -5187,7 +5187,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 149437;149437;128706;Oftastad comp;50 mikrog/ml + 5 mg/ml;silmätipat, liuos;3 x 2.5 ml;ml;;timololi, yhdistelmävalmisteet;1237;1;0;1;1;
 149484;149484;1213;Catapresan;150 mikrog;tabletti;100;kpl;;klonidiini;;1;0;1;1;
 149498;149498;197384;Lenalidomide Grindeks;7.5 mg;kapseli, kova;21;kpl;;lenalidomidi;2142;1;0;1;1;
-149499;149499;205656;Loceryl;5 %;lääkekynsilakka;5 ml;ml;Lasta;amorolfiini;0471;1;0;1;1;
+149499;149499;205656;Loceryl;5 %;lääkekynsilakka;5 ml;ml;Lasta;amorolfiini;0471;1;0;1;1;2026-12-15
 149525;149525;77076;Cerenia;60 mg;tabletti;4;kpl;;Maropitant;;0;1;1;1;
 149562;149562;225012;Apixaban ratiopharm GmbH;5 mg;tabletti, kalvopäällysteinen;200;kpl;;apiksabaani;2402;1;0;1;1;
 149680;149680;198591;Rivaroxaban Orion;20 mg;tabletti, kalvopäällysteinen;28;kpl;;rivaroksabaani;2406;1;0;1;1;
@@ -5231,7 +5231,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 151239;151239;158580;Orfadin;4 mg/ml;oraalisuspensio;90 ml;ml;Mittaruisku;nitisinoni;;1;0;1;1;
 151305;151305;123906;Quetiapine Accord;25 mg;tabletti, kalvopäällysteinen;100;kpl;;ketiapiini;1088;1;0;1;1;
 151341;151341;136221;Rebif;22 mikrog;injektioneste, liuos, esitäytetty kynä;12 x 22 mikrog;kpl;;interferoni beeta-1a;;1;0;1;1;
-151394;151394;91679;Oriptan;50 mg;tabletti, kalvopäällysteinen;12;kpl;;sumatriptaani;0328;1;0;1;1;
+151394;151394;91679;Oriptan;50 mg;tabletti, kalvopäällysteinen;12;kpl;;sumatriptaani;0328;1;0;1;1;2026-12-15
 151473;151473;91686;Oriptan;100 mg;tabletti, kalvopäällysteinen;18;kpl;;sumatriptaani;0327;1;0;1;1;
 151491;151491;118538;Olanzapin Ratiopharm;5 mg;tabletti;98;kpl;;olantsapiini;0701;1;0;1;1;
 151505;151505;210211;Neuramin;50 mg/ml;injektioneste, liuos;20 ml;ml;;tiamiini (B1-vitamiini);3083;1;0;1;1;
@@ -6302,7 +6302,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 185031;185031;201565;Bicavera 1.5 % Glukoosi, 1.25 Mmol/L Kalsium;1.5 % glukoosi, 1.25 mmol/l kalsium;peritoneaalidialyysineste;2 x 5000 ml;ml;;Hypertoniset liuokset;;1;0;1;1;
 185037;185037;197599;Elvanse Adult;50 mg;kapseli, kova;30;kpl;;lisdeksamfetamiini;;1;0;0;1;
 185107;185107;211565;Forminet;500 mg;tabletti, kalvopäällysteinen;100;kpl;;metformiini;0029;1;0;1;1;
-185130;185130;168948;Jylamvo;2 mg/ml;oraaliliuos;60 ml;ml;;metotreksaatti;;1;0;1;1;
+185130;185130;168948;Jylamvo;2 mg/ml;oraaliliuos;60 ml;ml;Mittaruisku;metotreksaatti;;1;0;1;1;
 185201;185201;196028;Nepexto;50 mg;injektioneste, liuos, esitäytetty kynä;12 x 50 mg;kpl;;etanersepti;2440;1;0;1;1;
 185322;007083;6012;Kefexin;750 mg;tabletti, kalvopäällysteinen;20;kpl;;kefaleksiini;0210;1;0;1;0;
 185329;185329;186201;Paraceon;1 g;peräpuikko;10;kpl;;parasetamoli;;1;0;1;1;
@@ -6373,7 +6373,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 187410;187410;201217;Fycompa;10 mg;tabletti, kalvopäällysteinen;28;kpl;;perampaneeli;2531;1;0;1;1;
 187490;187490;216700;Varenicline Orion;1 mg;tabletti, kalvopäällysteinen;112;kpl;;varenikliini;1910;1;0;1;1;
 187528;187528;211777;Wegovy FlexTouch;2.4 mg;injektioneste, liuos, esitäytetty kynä;3 ml;kpl;;semaglutidi;2765;1;0;0;1;2026-11-17
-187536;187536;181673;Ovitrelle;250 mikrog;injektioneste, liuos, esitäytetty kynä;0.5 ml;kpl;;koriogonadotropiini alfa;2010;1;0;1;1;
+187536;187536;181673;Ovitrelle;250 mikrog;injektioneste, liuos, esitäytetty kynä;0.5 ml;kpl;;koriogonadotropiini alfa;2010;1;0;1;1;2026-12-15
 187539;187539;210804;ADZYNMA;500 IU;injektiokuiva-aine ja liuotin, liuosta varten;500 IU + 5 ml;kpl;;apadamtaasi alfa ja sinaksadamtaasi alfa;;1;0;1;1;
 187541;187541;161145;Buprenorphine Sandoz;15 mikrog/tunti;depotlaastari;12;kpl;;buprenorfiini;1713;1;0;1;1;
 187595;187595;33957;Elidel;10 mg/g;emulsiovoide;30 g;g;;pimekrolimuusi;;1;0;1;1;
@@ -6663,7 +6663,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 198361;198361;173228;Clarithromycin Krka;500 mg;tabletti, kalvopäällysteinen;14;kpl;;klaritromysiini;0231;1;0;1;1;
 198367;198367;177274;Bicavera 2.3 % Glukoosi, 1.75 Mmol/L Kalsium;;peritoneaalidialyysineste;2 x 5000 ml;ml;;Hypertoniset liuokset;;1;0;1;1;
 198407;198407;217062;Alkacit;10 mEq;säädellysti vapauttava tabletti;100;kpl;;kaliumsitraatti;;1;0;1;1;
-198567;198567;217190;Ziextenzo;6 mg;injektioneste, liuos, esitäytetty ruisku;0.6 ml;kpl;;pegfilgrastiimi;2298;1;0;1;1;
+198567;198567;217190;Ziextenzo;6 mg;injektioneste, liuos, esitäytetty ruisku;0.6 ml;kpl;;pegfilgrastiimi;2298;1;0;1;1;2026-12-15
 198580;125125;1087;Alkeran;2 mg;tabletti, kalvopäällysteinen;25;kpl;;melfalaani;1632;1;0;1;0;
 198582;198582;86933;Losatrix;50 mg;tabletti, kalvopäällysteinen;100;kpl;;losartaani;1045;1;0;1;1;
 198638;198638;217659;Ryeqo;40 mg / 1 mg / 0.5 mg;tabletti, kalvopäällysteinen;28;kpl;;relugoliksi, estradioli ja noretisteroni;2634;1;0;1;1;
@@ -6931,14 +6931,14 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 378501;378501;203;Leukeran;2 mg;tabletti, kalvopäällysteinen;25;kpl;;klorambusiili;;1;0;1;1;
 378690;378690;9725;Iomeron;350 mg I/ml;injektioneste, liuos;10 x 100 ml;ml;;jomeproli;;1;0;1;1;
 378756;378756;103856;Valsartan Actavis;40 mg;tabletti, kalvopäällysteinen;28;kpl;;valsartaani;1046;1;0;1;1;
-378840;378840;215777;Latuda;37 mg;tabletti, kalvopäällysteinen;28 x 1;kpl;;lurasidoni;2532;1;0;1;1;
+378840;378840;215777;Latuda;37 mg;tabletti, kalvopäällysteinen;28 x 1;kpl;;lurasidoni;2532;1;0;1;1;2026-12-15
 378880;378880;181895;Zovirax;400 mg;tabletti;25;kpl;;asikloviiri;0244;1;0;1;1;
 378896;378896;208190;Remodulin;10 mg/ml;infuusioneste, liuos;20 ml;ml;;treprostiniili;2320;1;0;0;1;2026-11-01
 378939;378939;217644;Bactroban Nasal;2 %;nenävoide;3 g;g;;mupirosiini;1916;1;0;1;1;
 378969;378969;107176;Esomeprazol Sandoz;40 mg;enterotabletti;28;kpl;;esomepratsoli;0635;1;0;1;1;
 378971;378971;208304;Tadalafil STADA Nordic;20 mg;tabletti, kalvopäällysteinen;8 x 1;kpl;;tadalafiili;0860;1;0;1;1;
 378986;378986;187169;Zyclara;3.75 %;emulsiovoide;28 x 250 mg;mg;;imikimodi;1962;1;0;0;1;2026-11-17
-378994;378994;213733;Adempas;1 mg;tabletti, kalvopäällysteinen;42;kpl;;riosiguaatti;2677;1;0;1;1;
+378994;378994;213733;Adempas;1 mg;tabletti, kalvopäällysteinen;42;kpl;;riosiguaatti;2677;1;0;1;1;2026-12-15
 379034;379034;155652;Yasmin;0.03 mg / 3 mg;tabletti, kalvopäällysteinen;6 x 21;kpl;;drospirenoni ja etinyyliestradioli;1360;1;0;1;1;
 379058;379058;170966;Etoricoxib Orion;90 mg;tabletti, kalvopäällysteinen;30;kpl;;etorikoksibi;0308;1;0;1;1;
 379071;379071;219217;Rosuvastatin/Ezetimib Krka;30 mg / 10 mg;tabletti, kalvopäällysteinen;30;kpl;;rosuvastatiini ja etsetimibi;;1;0;1;1;
@@ -6990,7 +6990,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 380823;380823;209174;Teriflunomide Krka;14 mg;tabletti, kalvopäällysteinen;28;kpl;;teriflunomidi;1655;1;0;1;1;
 380875;568892;89389;Olanzapin Sandoz;5 mg;tabletti, kalvopäällysteinen;100;kpl;;olantsapiini;0701;1;0;1;0;
 380883;380883;179943;Buprenorphine/Naloxone G.L. Pharma;8 mg / 2 mg;resoribletti;28;kpl;;buprenorfiini, yhdistelmävalmisteet;2035;1;0;1;1;
-380901;380901;166340;Fampyra;10 mg;depottabletti;56;kpl;;fampridiini;1422;1;0;1;1;
+380901;380901;166340;Fampyra;10 mg;depottabletti;56;kpl;;fampridiini;1422;1;0;1;1;2026-12-15
 380961;186252;173290;Abakavir/Lamivudin Viatris;600 mg / 300 mg;tabletti, kalvopäällysteinen;30;kpl;;lamivudiini ja abakaviiri;1245;1;0;1;0;
 380985;380985;198986;Ataxxa vet;200 mg / 40 mg;paikallisvaleluliuos;1 x 0.4 ml;kpl;;Permetriini, yhdistelmävalmisteet;;0;1;1;1;
 381001;381001;203525;Mirtazapin ratiopharm;15 mg;tabletti, kalvopäällysteinen;30;kpl;;mirtatsapiini;0544;1;0;1;1;
@@ -7548,7 +7548,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 401886;401886;205400;Ibuxin-Caps;400 mg;kapseli, pehmeä;10;kpl;;ibuprofeeni;0292;1;0;1;1;
 401922;401922;228292;Esperoct;3000 IU;injektiokuiva-aine ja liuotin, liuosta varten;3000 IU;kpl;;hyytymistekijä VIII;3132;1;0;1;1;
 402066;402066;41705;Risperidon Sandoz;2 mg;tabletti, kalvopäällysteinen;100;kpl;;risperidoni;0948;1;0;1;1;
-402083;402083;140459;Esomeprazol Orion;20 mg;enterotabletti;100;kpl;;esomepratsoli;0558;1;0;1;1;
+402083;402083;140459;Esomeprazol Orion;20 mg;enterotabletti;100;kpl;;esomepratsoli;0558;1;0;1;1;2026-12-15
 402126;402126;194278;Vildagliptin/Metformin STADA;50 mg / 850 mg;tabletti, kalvopäällysteinen;180;kpl;;metformiini ja vildagliptiini;1032;1;0;0;1;
 402175;402175;218710;Flagyl;500 mg;emätinpuikko;10;kpl;;metronidatsoli;1911;1;0;1;1;
 402191;402191;196574;Vemlidy;25 mg;tabletti, kalvopäällysteinen;30;kpl;;tenofoviirialafenamidi;2251;1;0;0;1;2024-01-01
@@ -7826,7 +7826,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 411282;411282;173397;Atorvastatin Accord;20 mg;tabletti, kalvopäällysteinen;30;kpl;;atorvastatiini;1084;1;0;0;1;
 411305;411305;125667;BRINAVESS;20 mg/ml;infuusiokonsentraatti, liuosta varten;25 ml;ml;;vernakalantti;;1;0;1;1;
 411322;411322;1439;Lamictal;25 mg;tabletti;56;kpl;;lamotrigiini;;1;0;0;1;
-411326;411326;213628;Maxalt Rapitab;10 mg;tabletti, kylmäkuivattu;6 x 1;kpl;;ritsatriptaani;1132;1;0;1;1;
+411326;411326;213628;Maxalt Rapitab;10 mg;tabletti, kylmäkuivattu;6 x 1;kpl;;ritsatriptaani;1132;1;0;1;1;2026-12-15
 411342;411342;188099;Atorvastatin Orion Pharma;20 mg;tabletti, kalvopäällysteinen;100;kpl;;atorvastatiini;1084;1;0;1;1;
 411628;411628;198182;Ultomiris;300 mg / 3 ml;infuusiokonsentraatti, liuosta varten;3 ml;kpl;;ravulitsumabi;;1;0;1;1;
 411827;101938;8365;Epivir;150 mg;tabletti, kalvopäällysteinen;60;kpl;;lamivudiini;1164;1;0;1;0;
@@ -7979,7 +7979,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 417470;417470;129229;Pulmonox Awo;0.1 %;lääkkeellinen kaasu, puristettu;10 l;l;;typpioksidi;;1;0;1;1;
 417518;417518;215343;Zeqmelit;8 mg;kalvo, suussa hajoava;2;kpl;;deksametasoni;;1;0;1;1;
 417523;417523;178460;Bortezomib Stada;2.5 mg/ml;injektioneste, liuos;1.4 ml;ml;;bortetsomibi;2557;1;0;1;1;
-417549;417549;186891;Leuprorelin Sandoz;5 mg;implantaatti, esitäytetty ruisku;1;kpl;;leuproreliini;2174;1;0;1;1;
+417549;417549;186891;Leuprorelin Sandoz;5 mg;implantaatti, esitäytetty ruisku;1;kpl;;leuproreliini;2174;1;0;1;1;2026-12-15
 417568;417568;3286;Abboticin;500 mg;tabletti, kalvopäällysteinen;30;kpl;;erytromysiini;;1;0;0;1;
 417618;417618;108215;Strongid-P vet;44 %;oraalipasta;26 g;g;;Pyranteeli;;0;1;1;1;
 417626;417626;199981;Trisenox;2 mg/ml;infuusiokonsentraatti, liuosta varten;10 x 6 ml;ml;;arseenitrioksidi;2491;1;0;1;1;
@@ -8873,7 +8873,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 448821;448821;132711;Rosuvastatin Krka;5 mg;tabletti, kalvopäällysteinen;100;kpl;;rosuvastatiini;1013;1;0;1;1;
 448875;448875;213366;Wegovy FlexTouch;0.25 mg;injektioneste, liuos, esitäytetty kynä;1.5 ml;kpl;;semaglutidi;2747;1;0;0;1;2025-08-01
 448920;448920;219836;Ituxredi;500 mg;infuusiokonsentraatti, liuosta varten;500 mg;kpl;;rituksimabi;1116;1;0;1;1;
-448930;510885;92530;Montelukast Ratiopharm;5 mg;purutabletti;28;kpl;;montelukasti;0855;1;0;1;0;
+448930;510885;92530;Montelukast Ratiopharm;5 mg;purutabletti;28;kpl;;montelukasti;0855;1;0;1;0;2026-12-15
 448944;448944;8733;Corvert;87 mikrog/ml;infuusioneste, liuos;10 ml;ml;;ibutilidi;1967;1;0;0;1;2026-12-01
 448977;074192;1775;Anafranil;10 mg;tabletti, päällystetty;100;kpl;;klomipramiini;;1;0;1;0;
 449026;449026;200598;Myrelez;90 mg;injektioneste, liuos, esitäytetty ruisku;90 mg;kpl;;lanreotidi;2023;1;0;1;1;
@@ -9184,7 +9184,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 459982;459982;2930;Stambutol;400 mg;tabletti, kalvopäällysteinen;100;kpl;;etambutoli;;1;0;0;1;
 460017;460017;169962;Olmesartan medoxomil Krka;10 mg;tabletti, kalvopäällysteinen;98;kpl;;olmesartaanimedoksomiili;1062;1;0;1;1;
 460105;460105;25;Carbo Medicinalis;250 mg;tabletti;50;kpl;;lääkehiili;;1;0;1;1;
-460133;460133;85198;Oxyratio Depot;80 mg;depottabletti;98;kpl;;oksikodoni;1559;1;0;1;1;
+460133;460133;85198;Oxyratio Depot;80 mg;depottabletti;98;kpl;;oksikodoni;1559;1;0;1;1;2026-12-15
 460137;460137;167670;Briviact;10 mg/ml;injektio-/infuusioneste, liuos;10 x 5 ml;ml;;brivarasetaami;2380;1;0;1;1;
 460260;460260;210142;Axitinib Accord;1 mg;tabletti, kalvopäällysteinen;56;kpl;;aksitinibi;2713;1;0;1;1;
 460287;460287;2106;Propral;10 mg;tabletti;30;kpl;;propranololi;1401;1;0;1;1;
@@ -9664,7 +9664,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 475725;475725;198673;Atorbir;40 mg;tabletti, kalvopäällysteinen;100;kpl;;atorvastatiini;0573;1;0;1;1;
 475727;149391;146753;Meloxoral;0.5 mg/ml;oraalisuspensio;10 ml;ml;Mittaruisku;Meloksikaami;;0;1;1;0;
 475728;475728;199567;Bravecto;250 mg;paikallisvaleluliuos;2 x 0.89 ml;kpl;;Fluralaner;;0;1;1;1;
-475804;475804;178784;Yaz;0.02 mg / 3 mg;tabletti, kalvopäällysteinen;3 x 28;kpl;;drospirenoni ja etinyyliestradioli;2033;1;0;1;1;
+475804;475804;178784;Yaz;0.02 mg / 3 mg;tabletti, kalvopäällysteinen;3 x 28;kpl;;drospirenoni ja etinyyliestradioli;2033;1;0;1;1;2026-12-15
 475853;475853;192437;Frontect;33.8 mg / 252.4 mg;paikallisvaleluliuos;3 x 0.5 ml;kpl;;Fiproniili, yhdistelmävalmisteet;;0;1;1;1;
 475862;475862;161296;Omeprazol ratiopharm;20 mg;enterokapseli, kova;28;kpl;;omepratsoli;1328;1;0;1;1;
 475908;475908;209695;Apremilast Sandoz;30 mg;tabletti, kalvopäällysteinen;56;kpl;;apremilasti;2038;1;0;0;1;
@@ -9764,7 +9764,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 479186;479186;162724;Toujeo Solostar;300 U/ml;injektioneste, liuos, esitäytetty kynä;5 x 1.5 ml;ml;;glargininsuliini;2111;1;0;1;1;
 479260;479260;175881;Kevzara;200 mg;injektioneste, liuos, esitäytetty kynä;2 x 200 mg;kpl;;sarilumabi;;1;0;1;1;
 479365;479365;40228;Zanidip;20 mg;tabletti, kalvopäällysteinen;98;kpl;;lerkanidipiini;0876;1;0;1;1;
-479376;479376;196343;Glucosamin Orion;400 mg;tabletti, kalvopäällysteinen;180;kpl;;glukosamiini;;1;0;1;1;
+479376;479376;196343;Glucosamin Orion;400 mg;tabletti, kalvopäällysteinen;180;kpl;;glukosamiini;;1;0;1;1;2026-12-15
 479387;479387;171749;Tadalafil Sandoz;20 mg;tabletti, kalvopäällysteinen;8 x 1;kpl;;tadalafiili;0860;1;0;1;1;
 479414;479414;208344;EXBLIFEP;2 g / 0.5 g;kuiva-aine välikonsentraatiksi infuusionestettä varten, liuos;10 x 1;kpl;;kefepiimi ja beetalaktamaasin estäjä;;1;0;1;1;
 479448;479448;152094;Triplixam;5 mg / 1.25 mg / 5 mg;tabletti, kalvopäällysteinen;30;kpl;;perindopriili, amlodipiini ja indapamidi;;1;0;1;1;
@@ -10120,7 +10120,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 491249;491249;138122;Porcilis ColiClos;;injektioneste, suspensio;20 ml;ml;;Escherichia vaccine + Clostridium vaccine;;0;1;1;1;
 491272;491272;179534;Fluvastatin Viatris;40 mg;kapseli, kova;2 x 49;kpl;;fluvastatiini;;1;0;1;1;
 491301;491301;175877;Kevzara;200 mg;injektioneste, liuos, esitäytetty ruisku;2 x 200 mg;kpl;;sarilumabi;;1;0;0;1;2026-02-01
-491327;491327;219236;Slenyto;1 mg;depottabletti;30;kpl;;melatoniini;2908;1;0;1;1;
+491327;491327;219236;Slenyto;1 mg;depottabletti;30;kpl;;melatoniini;2908;1;0;1;1;2026-12-15
 491330;491330;171216;Caspofungin Lorien;70 mg;kuiva-aine välikonsentraatiksi infuusionestettä varten, liuos;70 mg;kpl;;kaspofungiini;1867;1;0;0;1;2024-01-15
 491343;491343;191683;Genvoya;150 mg / 150 mg / 200 mg / 10 mg;tabletti, kalvopäällysteinen;30;kpl;;emtrisitabiini, tenofoviirialafenamidi, elvitegraviiri ja kobisistaatti;1719;1;0;0;1;2026-08-01
 491396;491396;199194;Pirfenidone Sandoz;267 mg;tabletti, kalvopäällysteinen;63 x 1;kpl;;pirfenidoni;2157;1;0;1;1;
@@ -10646,7 +10646,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 510853;510853;149476;Veloxa vet;150 mg / 144 mg / 50 mg;purutabletti;8;kpl;;Pratsikvanteeli, yhdistelmävalmisteet;;0;1;1;1;
 510869;510869;218446;Cosopt Sine;20 mg/ml + 5 mg/ml;silmätipat, liuos;10 ml;ml;;timololi, yhdistelmävalmisteet;2524;1;0;1;1;
 510882;510882;184150;Folic Acid Vitabalans;5 mg;tabletti;30;kpl;;foolihappo;;1;0;1;1;
-510885;510885;92530;Montelukast Ratiopharm;5 mg;purutabletti;28;kpl;;montelukasti;0855;1;0;1;1;
+510885;510885;92530;Montelukast Ratiopharm;5 mg;purutabletti;28;kpl;;montelukasti;0855;1;0;1;1;2026-12-15
 510902;510902;197388;Lenalidomide Grindeks;15 mg;kapseli, kova;21;kpl;;lenalidomidi;2144;1;0;1;1;
 510951;510951;171079;Tenofovir disoproxil Viatris;245 mg;tabletti, kalvopäällysteinen;30;kpl;;tenofoviiridisoproksiili;0900;1;0;1;1;
 510961;510961;185472;Posaconazole AHCL;40 mg/ml;oraalisuspensio;105 ml;ml;Mittalusikka;posakonatsoli;1415;1;0;1;1;
@@ -12552,7 +12552,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 580231;580231;201247;Lenalidomide Stada;10 mg;kapseli, kova;21 x 1;kpl;;lenalidomidi;2143;1;0;1;1;
 580249;580249;198339;Tiogiva;18 mikrog;inhalaatiojauhe, kapseli, kova;90 x 1;kpl;Inhalaatiolaite;tiotropiumbromidi;2580;1;0;1;1;
 580301;580301;222399;Nicotinell;21 mg / 24 tuntia;depotlaastari;21;kpl;;nikotiini;;1;0;1;1;
-580343;580343;163430;Esomeprazol Orion;20 mg;enterotabletti;14;kpl;;esomepratsoli;0558;1;0;1;1;
+580343;580343;163430;Esomeprazol Orion;20 mg;enterotabletti;14;kpl;;esomepratsoli;0558;1;0;1;1;2026-12-15
 580385;580385;188531;Adempas;2 mg;tabletti, kalvopäällysteinen;84;kpl;;riosiguaatti;2190;1;0;1;1;
 580416;580416;195460;Noradrenalin Fresenius Kabi;1 mg/ml;infuusiokonsentraatti, liuosta varten;10 x 4 ml;ml;;noradrenaliini;1764;1;0;1;1;
 580489;580489;149358;PHEBURANE;483 mg/g;rakeet;174 g;g;;natriumfenyylibutyraatti;;1;0;0;1;2025-10-01
@@ -12853,7 +12853,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 591340;591340;177530;Herzuma;150 mg;kuiva-aine välikonsentraatiksi infuusionestettä varten, liuos;150 mg;kpl;;trastutsumabi;0905;1;0;1;1;
 591405;591405;174646;Xeljanz;5 mg;tabletti, kalvopäällysteinen;56;kpl;;tofasitinibi;2120;1;0;1;1;
 591443;591443;153682;Burana Slow;800 mg;depottabletti;50;kpl;;ibuprofeeni;;1;0;0;1;2026-06-01
-591465;591465;127440;Esomeprazol Orion;20 mg;enterotabletti;28;kpl;;esomepratsoli;0558;1;0;1;1;
+591465;591465;127440;Esomeprazol Orion;20 mg;enterotabletti;28;kpl;;esomepratsoli;0558;1;0;1;1;2026-12-15
 591469;591469;195864;BRUKINSA;80 mg;kapseli, kova;120;kpl;;tsanubrutinibi;;1;0;1;1;
 591488;591488;203307;Paxlovid;150 mg + 100 mg;tabletti, kalvopäällysteinen;30 (20 + 10);kpl;;nirmatrelviiri ja ritonaviiri;;1;0;1;1;
 591662;591662;178586;Imatinib Accord;400 mg;tabletti, kalvopäällysteinen;30 x 1;kpl;;imatinibi;1400;1;0;0;1;2024-04-15
