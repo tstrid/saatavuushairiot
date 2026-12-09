@@ -1,5 +1,5 @@
 {
-  "fimeaSourceDate": "2026-12-05",
+  "fimeaSourceDate": "2026-12-09",
   "records": [
     {
       "atcCode": "",
@@ -123859,7 +123859,7 @@
       "shortageCovered": true,
       "strength": "4000 IU / 0.4 ml",
       "substitutionGroup": "2945",
-      "unit": "kpl"
+      "unit": "ml"
     },
     {
       "atcCode": "hydrokortisoni",
@@ -136069,7 +136069,7 @@
       "shortageCovered": true,
       "strength": "1000 IU / 0.5 ml",
       "substitutionGroup": "2939",
-      "unit": "kpl"
+      "unit": "ml"
     },
     {
       "atcCode": "olantsapiini",
@@ -144363,7 +144363,7 @@
       "shortageCovered": true,
       "strength": "30000 IU / 0.75 ml",
       "substitutionGroup": "2942",
-      "unit": "kpl"
+      "unit": "ml"
     },
     {
       "atcCode": "doksorubisiini",
@@ -167089,7 +167089,7 @@
       "shortageCovered": true,
       "strength": "3000 IU / 0.3 ml",
       "substitutionGroup": "2943",
-      "unit": "kpl"
+      "unit": "ml"
     },
     {
       "atcCode": "bisoprololi",
@@ -178121,7 +178121,7 @@
       "identifierType": "1",
       "isCurrent": true,
       "isHumanMedicine": false,
-      "isOnMarket": false,
+      "isOnMarket": true,
       "isVeterinaryMedicine": true,
       "kind": "medicine",
       "marketRemovalDate": "",
@@ -187087,6 +187087,28 @@
       "shortageCovered": true,
       "strength": "5 mg",
       "substitutionGroup": "2516",
+      "unit": "kpl"
+    },
+    {
+      "atcCode": "nirogasestaatti",
+      "currentNumber": "433781",
+      "device": "",
+      "dosageForm": "tabletti, kalvopäällysteinen",
+      "identifierType": "1",
+      "isCurrent": true,
+      "isHumanMedicine": true,
+      "isOnMarket": false,
+      "isVeterinaryMedicine": false,
+      "kind": "medicine",
+      "marketRemovalDate": "",
+      "name": "Ogsiveo",
+      "number": "433781",
+      "packageIdentifier": "215893",
+      "packageSize": "56",
+      "prescriptionStatus": "",
+      "shortageCovered": true,
+      "strength": "100 mg",
+      "substitutionGroup": "",
       "unit": "kpl"
     },
     {
@@ -219075,7 +219097,7 @@
       "shortageCovered": true,
       "strength": "8000 IU / 0.8 ml",
       "substitutionGroup": "2949",
-      "unit": "kpl"
+      "unit": "ml"
     },
     {
       "atcCode": "nimodipiini",
@@ -219393,7 +219415,7 @@
       "identifierType": "1",
       "isCurrent": true,
       "isHumanMedicine": false,
-      "isOnMarket": false,
+      "isOnMarket": true,
       "isVeterinaryMedicine": true,
       "kind": "medicine",
       "marketRemovalDate": "",
@@ -224421,7 +224443,7 @@
       "shortageCovered": true,
       "strength": "5000 IU / 0.5 ml",
       "substitutionGroup": "2946",
-      "unit": "kpl"
+      "unit": "ml"
     },
     {
       "atcCode": "klopidogreeli",
@@ -253515,7 +253537,7 @@
       "identifierType": "1",
       "isCurrent": true,
       "isHumanMedicine": false,
-      "isOnMarket": false,
+      "isOnMarket": true,
       "isVeterinaryMedicine": true,
       "kind": "medicine",
       "marketRemovalDate": "",
@@ -277133,7 +277155,7 @@
       "shortageCovered": true,
       "strength": "20000 IU / 0.5 ml",
       "substitutionGroup": "2940",
-      "unit": "kpl"
+      "unit": "ml"
     },
     {
       "atcCode": "olodateroli ja tiotropiumbromidi",
@@ -285305,7 +285327,7 @@
       "identifierType": "1",
       "isCurrent": true,
       "isHumanMedicine": false,
-      "isOnMarket": false,
+      "isOnMarket": true,
       "isVeterinaryMedicine": true,
       "kind": "medicine",
       "marketRemovalDate": "",
