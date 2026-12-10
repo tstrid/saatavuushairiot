@@ -11822,7 +11822,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 553784;553784;16971;Beclomet Easyhaler;400 mikrog/annos;inhalaatiojauhe;100 annosta;annosta;;beklometasoni;;1;0;1;1;
 553802;553802;187350;Samsca;7.5 mg;tabletti;10 x 1;kpl;;tolvaptaani;2717;1;0;1;1;
 553803;553803;213887;Vocabria;600 mg;injektioneste, depotsuspensio;3 ml;kpl;;kabotegraviiri;2587;1;0;0;1;
-553814;553814;164682;Repatha;140 mg;injektioneste, liuos, esitäytetty kynä;6 x 1 ml (3 x 2);ml;;evolokumabi;2704;1;0;1;1;
+553814;553814;164682;Repatha;140 mg;injektioneste, liuos, esitäytetty kynä;6 (3 x 2) x 1 ml;ml;;evolokumabi;2704;1;0;1;1;
 553826;553826;11091;Etalpha;0.5 mikrog;kapseli, pehmeä;30;kpl;;alfakalsidoli;;1;0;0;1;
 553842;553842;11092;Etalpha;0.5 mikrog;kapseli, pehmeä;50;kpl;;alfakalsidoli;;1;0;0;1;
 553844;553844;184700;Dasatinib Sandoz;20 mg;tabletti, kalvopäällysteinen;60 x 1;kpl;;dasatinibi;2132;1;0;1;1;

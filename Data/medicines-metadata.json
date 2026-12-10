@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-09T21:08:46.050795+00:00",
-  "fimeaSourceDate": "2026-12-09",
+  "generatedAt": "2026-12-10T22:52:30.577804+00:00",
+  "fimeaSourceDate": "2026-12-10",
   "sourceURL": "https://data.pilvi.fimea.fi/avoin-data/Perusrekisteri2026.xml",
-  "sourceSHA256": "777a1a0ba8976f96c23b98797b4eed5a4002715babfd0afd23ae156a9bc52f0c",
+  "sourceSHA256": "0cb2ac687d45bd0c55c5a6ec449cb4ca48549800d881a92659f599f67db47f22",
   "recordCount": 13062,
   "currentRecordCount": 11828,
   "aliasRecordCount": 1234,
@@ -14,6 +14,6 @@
   "substitutionGroupCount": 1680,
   "emptyNameCount": 0,
   "outputByteCount": 1434335,
-  "outputSHA256": "c919e1cf7e649ad5bffc7ab7d840685421f3d91e88e891c828dbb8ccdda7bd45",
+  "outputSHA256": "97917ee6b2ec5f3532a8c2aedd41ee97eb46ee3e27cb51c9ca25ae18049862ba",
   "validationStatus": "passed"
 }
