@@ -431,11 +431,11 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 010702;010702;11403;Sepram;40 mg;tabletti, kalvopäällysteinen;28;kpl;;sitalopraami;0386;1;0;1;1;
 010706;010706;36157;Lumigan;0.3 mg/ml;silmätipat, liuos;3 x 3 ml;ml;;bimatoprosti;1362;1;0;1;1;
 010708;010708;33090;Atarax;25 mg;tabletti, kalvopäällysteinen;25;kpl;;hydroksitsiini;0488;1;0;1;1;
-010729;085488;31209;Natriumklorid Baxter Viaflo;9 mg/ml;infuusioneste, liuos;30 x 250 ml;ml;;elektrolyytit;1759;1;0;1;0;
+010729;085488;31209;Natriumklorid Baxter Viaflo;9 mg/ml;infuusioneste, liuos;30 x 250 ml;ml;;natriumkloridi;1759;1;0;1;0;
 010730;010730;25669;Glucophage;1000 mg;tabletti, kalvopäällysteinen;100;kpl;;metformiini;0027;1;0;1;1;
-010740;429098;31210;Natriumklorid Baxter Viaflo;9 mg/ml;infuusioneste, liuos;20 x 500 ml;ml;;elektrolyytit;1759;1;0;1;0;
+010740;429098;31210;Natriumklorid Baxter Viaflo;9 mg/ml;infuusioneste, liuos;20 x 500 ml;ml;;natriumkloridi;1759;1;0;1;0;
 010746;010746;37265;Optinate Septimum;35 mg;tabletti, kalvopäällysteinen;12;kpl;;risedronaatti;1017;1;0;0;1;2025-08-01
-010760;580960;31211;Natriumklorid Baxter Viaflo;9 mg/ml;infuusioneste, liuos;10 x 1000 ml;ml;;elektrolyytit;1759;1;0;1;0;
+010760;580960;31211;Natriumklorid Baxter Viaflo;9 mg/ml;infuusioneste, liuos;10 x 1000 ml;ml;;natriumkloridi;1759;1;0;1;0;
 010761;010761;41247;Heinix;10 mg;tabletti, kalvopäällysteinen;10;kpl;;setiritsiini;0429;1;0;1;1;
 010827;010827;2765;Daonil;1.75 mg;tabletti;30;kpl;;glibenklamidi;;1;0;0;1;
 010848;588227;26452;Somavert;20 mg;injektiokuiva-aine ja liuotin, liuosta varten;30 x (20 mg + 1 ml);annos;;pegvisomantti;;1;0;1;0;
@@ -3262,7 +3262,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 085366;085366;120826;Votrient;200 mg;tabletti, kalvopäällysteinen;90;kpl;;patsopanibi;2416;1;0;1;1;
 085374;438058;128790;Atorbir;10 mg;tabletti, kalvopäällysteinen;100;kpl;;atorvastatiini;1080;1;0;1;0;
 085407;085407;6848;Ventoline;1 mg/ml;sumutinliuos;20 x 2.5 ml;ml;;salbutamoli;2762;1;0;1;1;
-085488;085488;31209;Natriumklorid Baxter Viaflo;9 mg/ml;infuusioneste, liuos;30 x 250 ml;ml;;elektrolyytit;1759;1;0;1;1;
+085488;085488;31209;Natriumklorid Baxter Viaflo;9 mg/ml;infuusioneste, liuos;30 x 250 ml;ml;;natriumkloridi;1759;1;0;1;1;
 085506;085506;4424;Dinit;1.25 mg/annos;sumute suuonteloon, liuos;180;annosta;;isosorbididinitraatti;;1;0;1;1;
 085568;085568;194811;Lixiana;60 mg;tabletti, kalvopäällysteinen;100;kpl;;edoksabaani;2019;1;0;0;1;2024-04-01
 085603;085603;162558;Digoxin Orion;0.25 mg;tabletti;90;kpl;;digoksiini;;1;0;1;1;
@@ -4231,7 +4231,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 115593;115593;183119;Octreotide ratiopharm;30 mg;injektiokuiva-aine ja liuotin, depotsuspensiota varten;30 mg + 2 ml;kpl;;oktreotidi;2247;1;0;1;1;
 115622;115622;167041;Tanonalla;20 mg / 10 mg;depottabletti;30 x 1;kpl;;oksikodoni ja naloksoni;1702;1;0;1;1;
 115642;115642;20436;Trusopt;20 mg/ml;silmätipat, liuos;5 ml;ml;;dortsolamidi;;1;0;1;1;
-115739;115739;221617;Pyzchiva;45 mg;injektioneste, liuos, esitäytetty kynä;45 mg;kpl;;ustekinumabi;3019;1;0;1;1;
+115739;115739;221617;Pyzchiva;45 mg;injektioneste, liuos, esitäytetty kynä;45 mg;kpl;Injektiokynä;ustekinumabi;3019;1;0;1;1;
 115753;115753;180126;Dasatinib Stada;50 mg;tabletti, kalvopäällysteinen;60 x 1;kpl;;dasatinibi;1946;1;0;1;1;
 115769;115769;186005;RoActemra;162 mg;injektioneste, liuos, esitäytetty kynä;4 x 0.9 ml;ml;;tosilitsumabi;2961;1;0;1;1;
 115831;115831;163114;Aripiprazol Stada;10 mg;tabletti;30 x 1;kpl;;aripipratsoli;0728;1;0;1;1;
@@ -6997,7 +6997,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 381005;381005;138875;Nicotinell Tropical Fruit;2 mg;lääkepurukumi;204;kpl;;nikotiini;;1;0;1;1;
 381053;381053;18510;Skinoren;200 mg/g;emulsiovoide;50 g;g;;atselaiinihappo;;1;0;1;1;
 381079;381079;18511;Advantan;0.1 %;emulsiovoide;50 g;g;;metyyliprednisoloniaseponaatti;;1;0;1;1;
-381139;381139;221618;Pyzchiva;90 mg;injektioneste, liuos, esitäytetty kynä;90 mg;kpl;;ustekinumabi;3020;1;0;1;1;
+381139;381139;221618;Pyzchiva;90 mg;injektioneste, liuos, esitäytetty kynä;90 mg;kpl;Injektiokynä;ustekinumabi;3020;1;0;1;1;
 381175;381175;116102;Flushnil;500 mg;tabletti, kalvopäällysteinen;42;kpl;;valasikloviiri;0247;1;0;1;1;
 381231;381231;151247;Stronghold;30 mg;paikallisvaleluliuos;3 x 30 mg;kpl;;selamectin;;0;1;1;1;
 381239;381239;207038;Venlafaxin Sandoz;150 mg;depottabletti;30;kpl;;venlafaksiini;1022;1;0;1;1;
@@ -7683,7 +7683,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 406165;406165;12789;Serdolect;20 mg;tabletti, kalvopäällysteinen;28;kpl;;sertindoli;;1;0;0;1;2025-09-01
 406203;406203;22269;Paracox-5 vet.;;suspensio oraalisuspensiota varten;5 x 5000 annosta;annosta;;Kokkidirokote;;0;1;1;1;
 406272;406272;7247;Naprosyn;250 mg;tabletti;100;kpl;;naprokseeni;;1;0;0;1;
-406307;406307;213694;Natriumklorid Baxter Viaflo;9 mg/ml;infuusioneste, liuos;12 x 1000 ml;ml;;elektrolyytit;1759;1;0;1;1;
+406307;406307;213694;Natriumklorid Baxter Viaflo;9 mg/ml;infuusioneste, liuos;12 x 1000 ml;ml;;natriumkloridi;1759;1;0;1;1;
 406322;406322;12792;Serdolect;4 mg;tabletti, kalvopäällysteinen;100;kpl;;sertindoli;;1;0;1;1;
 406346;406346;197090;Hukyndra;40 mg;injektioneste, liuos, esitäytetty kynä;6 x 0.4 ml;kpl;;adalimumabi;2636;1;0;1;1;
 406371;406371;12786;Serdolect;12 mg;tabletti, kalvopäällysteinen;100;kpl;;sertindoli;;1;0;1;1;
@@ -8313,7 +8313,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 428863;428863;200118;Erwinase;10000 U;injektio-/infuusiokuiva-aine liuosta varten;5 x 10000 U;yksikköä;;asparaginaasi;;1;0;1;1;
 428884;428884;214033;Metoject Pen;25 mg;injektioneste, liuos, esitäytetty kynä;0.50 ml;kpl;;metotreksaatti;;1;0;1;1;
 428910;428910;201200;Dymista;125 mikrog + 50 mikrog / annos;nenäsumute, suspensio;120 annosta (23 g);annosta;;flutikasoni, yhdistelmävalmisteet;2751;1;0;1;1;
-429098;429098;31210;Natriumklorid Baxter Viaflo;9 mg/ml;infuusioneste, liuos;20 x 500 ml;ml;;elektrolyytit;1759;1;0;1;1;
+429098;429098;31210;Natriumklorid Baxter Viaflo;9 mg/ml;infuusioneste, liuos;20 x 500 ml;ml;;natriumkloridi;1759;1;0;1;1;
 429226;429226;185232;Ambrisentan Accord;10 mg;tabletti, kalvopäällysteinen;30 x 1;kpl;;ambrisentaani;2248;1;0;1;1;
 429287;066820;151937;Kesium;500 mg / 125 mg;purutabletti;96;kpl;;Amoksisilliini ja entsyymi-inhibiittori;;0;1;1;0;
 429356;429356;209739;Entresto;49 mg / 51 mg;tabletti, kalvopäällysteinen;56;kpl;;valsartaani ja sakubitriili;1980;1;0;0;1;
@@ -11487,7 +11487,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 540463;540463;182608;Finomel;;infuusioneste, emulsio;4 x 1820 ml;ml;;yhdistelmävalmisteet;;1;0;0;1;2024-01-01
 540472;540472;178357;Candecam;8 mg / 5 mg;tabletti;28;kpl;;kandesartaani ja amlodipiini;;1;0;1;1;
 540499;540499;224199;Comirnaty LP.8.1;30 mikrog/annos;injektioneste, dispersio;10 x 6 annosta;annosta;;COVID-19-rokotteet, RNA-pohjaiset;;1;0;0;1;2026-11-30
-540503;540503;187471;Natriumklorid Baxter Viaflo;9 mg/ml;infuusioneste, liuos;60 x 100 ml;ml;;elektrolyytit;1759;1;0;1;1;
+540503;540503;187471;Natriumklorid Baxter Viaflo;9 mg/ml;infuusioneste, liuos;60 x 100 ml;ml;;natriumkloridi;1759;1;0;1;1;
 540527;540527;162687;Somavert;25 mg;injektiokuiva-aine ja liuotin, liuosta varten;30 x (25 mg + 1 ml);kpl;;pegvisomantti;;1;0;1;1;
 540577;540577;202974;Lacosamide hameln;10 mg/ml;infuusioneste, liuos;5 x 20 ml;ml;;lakosamidi;1429;1;0;1;1;
 540587;540587;147196;Carvedilol Orion;25 mg;tabletti, kalvopäällysteinen;100;kpl;;karvediloli;0085;1;0;1;1;
@@ -12565,7 +12565,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 580849;580849;177471;Rivaroxaban Sandoz;15 mg;tabletti, kalvopäällysteinen;28;kpl;;rivaroksabaani;2405;1;0;0;1;
 580901;580901;143906;Fostimon Set;150 IU;injektiokuiva-aine ja liuotin, liuosta varten;1;ml;;urofollitropiini;;1;0;0;1;2026-05-01
 580944;580944;2291;Rivatril;2 mg;tabletti;100;kpl;;klonatsepaami;;1;0;1;1;
-580960;580960;31211;Natriumklorid Baxter Viaflo;9 mg/ml;infuusioneste, liuos;10 x 1000 ml;ml;;elektrolyytit;1759;1;0;1;1;
+580960;580960;31211;Natriumklorid Baxter Viaflo;9 mg/ml;infuusioneste, liuos;10 x 1000 ml;ml;;natriumkloridi;1759;1;0;1;1;
 581015;581015;218341;Emla;25 mg/g + 25 mg/g;emulsiovoide;30 g;g;;yhdistelmävalmisteet;1170;1;0;1;1;
 581030;581030;154422;Brintellix;20 mg/ml;tipat, liuos;15 ml;ml;Tiputin;vortioksetiini;;1;0;1;1;
 581106;581106;145577;Dexdomitor;0.1 mg/ml;injektioneste, liuos;15 ml;ml;;Deksmedetomidiini;;0;1;1;1;

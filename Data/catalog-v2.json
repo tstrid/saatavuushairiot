@@ -1,5 +1,5 @@
 {
-  "fimeaSourceDate": "2026-12-10",
+  "fimeaSourceDate": "2026-12-11",
   "records": [
     {
       "atcCode": "",
@@ -10298,7 +10298,7 @@
       "unit": "kpl"
     },
     {
-      "atcCode": "elektrolyytit",
+      "atcCode": "natriumkloridi",
       "currentNumber": "085488",
       "device": "",
       "dosageForm": "infuusioneste, liuos",
@@ -10342,7 +10342,7 @@
       "unit": "kpl"
     },
     {
-      "atcCode": "elektrolyytit",
+      "atcCode": "natriumkloridi",
       "currentNumber": "429098",
       "device": "",
       "dosageForm": "infuusioneste, liuos",
@@ -10386,7 +10386,7 @@
       "unit": "kpl"
     },
     {
-      "atcCode": "elektrolyytit",
+      "atcCode": "natriumkloridi",
       "currentNumber": "580960",
       "device": "",
       "dosageForm": "infuusioneste, liuos",
@@ -72778,7 +72778,7 @@
       "unit": "ml"
     },
     {
-      "atcCode": "elektrolyytit",
+      "atcCode": "natriumkloridi",
       "currentNumber": "085488",
       "device": "",
       "dosageForm": "infuusioneste, liuos",
@@ -94120,7 +94120,7 @@
     {
       "atcCode": "ustekinumabi",
       "currentNumber": "115739",
-      "device": "",
+      "device": "Injektiokynä",
       "dosageForm": "injektioneste, liuos, esitäytetty kynä",
       "identifierType": "1",
       "isCurrent": true,
@@ -155126,7 +155126,7 @@
     {
       "atcCode": "ustekinumabi",
       "currentNumber": "381139",
-      "device": "",
+      "device": "Injektiokynä",
       "dosageForm": "injektioneste, liuos, esitäytetty kynä",
       "identifierType": "1",
       "isCurrent": true,
@@ -170304,7 +170304,7 @@
       "unit": "kpl"
     },
     {
-      "atcCode": "elektrolyytit",
+      "atcCode": "natriumkloridi",
       "currentNumber": "406307",
       "device": "",
       "dosageForm": "infuusioneste, liuos",
@@ -184186,7 +184186,7 @@
       "unit": "annosta"
     },
     {
-      "atcCode": "elektrolyytit",
+      "atcCode": "natriumkloridi",
       "currentNumber": "429098",
       "device": "",
       "dosageForm": "infuusioneste, liuos",
@@ -254300,7 +254300,7 @@
       "unit": "annosta"
     },
     {
-      "atcCode": "elektrolyytit",
+      "atcCode": "natriumkloridi",
       "currentNumber": "540503",
       "device": "",
       "dosageForm": "infuusioneste, liuos",
@@ -278082,7 +278082,7 @@
       "unit": "kpl"
     },
     {
-      "atcCode": "elektrolyytit",
+      "atcCode": "natriumkloridi",
       "currentNumber": "580960",
       "device": "",
       "dosageForm": "infuusioneste, liuos",
