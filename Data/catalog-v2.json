@@ -1,5 +1,5 @@
 {
-  "fimeaSourceDate": "2026-12-11",
+  "fimeaSourceDate": "2026-12-13",
   "records": [
     {
       "atcCode": "",
@@ -9497,7 +9497,7 @@
       "marketRemovalDate": "",
       "name": "Sporanox",
       "number": "009743",
-      "packageIdentifier": "148645",
+      "packageIdentifier": "160746",
       "packageSize": "28",
       "prescriptionStatus": "1",
       "shortageCovered": true,
@@ -31481,7 +31481,7 @@
       "shortageCovered": true,
       "strength": "0.4 - 2 x 10exp8 solua",
       "substitutionGroup": "",
-      "unit": "ml"
+      "unit": "kpl"
     },
     {
       "atcCode": "diklofenaakki",
@@ -53718,12 +53718,12 @@
       "name": "Fencovis RCE vet",
       "number": "062485",
       "packageIdentifier": "200449",
-      "packageSize": "1 x 5 annosta",
+      "packageSize": "10 ml",
       "prescriptionStatus": "",
       "shortageCovered": true,
       "strength": "",
       "substitutionGroup": "",
-      "unit": "annos"
+      "unit": "ml"
     },
     {
       "atcCode": "ihmisen papilloomavirus (tyyppi 16, 18) -rokote",
@@ -280348,7 +280348,7 @@
       "unit": "kpl"
     },
     {
-      "atcCode": "",
+      "atcCode": "leuproreliini",
       "currentNumber": "584145",
       "device": "",
       "dosageForm": "Injektioneste, depotsuspensio, esitäytetty ruisku",
@@ -287072,12 +287072,12 @@
       "name": "Fencovis RCE vet",
       "number": "596390",
       "packageIdentifier": "200446",
-      "packageSize": "10 x 1 annos",
+      "packageSize": "10 x 2 ml",
       "prescriptionStatus": "",
       "shortageCovered": true,
       "strength": "",
       "substitutionGroup": "",
-      "unit": "annos"
+      "unit": "ml"
     },
     {
       "atcCode": "propofoli",

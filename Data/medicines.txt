@@ -394,7 +394,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 009660;180419;23555;Protopic;0.1 %;voide;60 g;g;;takrolimuusi;0719;1;0;1;0;
 009679;009679;27342;Viread;245 mg;tabletti, kalvopäällysteinen;30;kpl;;tenofoviiridisoproksiili;0900;1;0;1;1;
 009688;057042;20513;Atacand Plus;16 mg / 12.5 mg;tabletti;98;kpl;;kandesartaani ja diureetit;1174;1;0;1;0;
-009743;009743;148645;Sporanox;100 mg;kapseli, kova;28;kpl;;itrakonatsoli;1344;1;0;1;1;
+009743;009743;160746;Sporanox;100 mg;kapseli, kova;28;kpl;;itrakonatsoli;1344;1;0;1;1;
 009810;009810;28536;Daivobet;50 / 500 mikrog/g;voide;60 g;g;;kalsipotrioli, yhdistelmävalmisteet;2461;1;0;1;1;
 009841;009841;32679;Symbicort Turbuhaler Forte;;inhalaatiojauhe;3 x 60 annosta;annosta;;formoteroli ja budesonidi;;1;0;1;1;
 009905;009905;746;Citanest Dental Octapressin;30 mg/ml + 0.54 mikrog/ml;injektioneste, liuos;100 x 1.8 ml;ml;;prilokaiini, yhdistelmävalmisteet;;1;0;1;1;
@@ -1390,7 +1390,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 033283;372398;127526;Telmisartan Stada;40 mg;tabletti, kalvopäällysteinen;98;kpl;;telmisartaani;0972;1;0;1;0;
 033323;033323;155414;Zyrtec;10 mg/ml;tipat, liuos;20 ml;ml;;setiritsiini;1389;1;0;1;1;
 033345;033345;123030;Alzane vet;5 mg/ml;injektioneste, liuos;10 ml;ml;;Atipametsoli;;0;1;1;1;
-033346;033346;194431;Tecartus;0.4 - 2 x 10exp8 solua;infuusioneste, dispersio;68 ml;ml;;breksukabtageeniautoleuseeli;;1;0;1;1;
+033346;033346;194431;Tecartus;0.4 - 2 x 10exp8 solua;infuusioneste, dispersio;68 ml;kpl;;breksukabtageeniautoleuseeli;;1;0;1;1;
 033357;033357;18223;Diclomex Rapid;50 mg;tabletti, kalvopäällysteinen;100;kpl;;diklofenaakki;0284;1;0;1;1;
 033391;033391;202467;Enjaymo;50 mg/ml;infuusioneste, liuos;1;kpl;;sutimlimabi;;1;0;1;1;
 033394;033394;186511;Pramipexol Stada;2.10 mg;depottabletti;100;kpl;;pramipeksoli;1140;1;0;1;1;
@@ -2397,7 +2397,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 062408;062408;4577;Imovane;7.5 mg;tabletti, kalvopäällysteinen;100;kpl;;tsopikloni;0373;1;0;1;1;
 062471;594931;3751;Transiderm-Nitro;5 mg / 24 tuntia;depotlaastari;100;kpl;;glyseryylitrinitraatti;;1;0;1;0;
 062473;062473;223537;Steqeyma;90 mg;injektioneste, liuos, esitäytetty ruisku;90 mg;kpl;Injektioruisku;ustekinumabi;2968;1;0;0;1;
-062485;062485;200449;Fencovis RCE vet;;injektioneste, suspensio;1 x 5 annosta;annos;;inactivated Bovine rotavirus vaccine + inactivated Bovine coronavirus vaccine + inactivated Escherichia;;0;1;1;1;
+062485;062485;200449;Fencovis RCE vet;;injektioneste, suspensio;10 ml;ml;;inactivated Bovine rotavirus vaccine + inactivated Bovine coronavirus vaccine + inactivated Escherichia;;0;1;1;1;
 062507;062507;190044;Cervarix;;injektioneste, suspensio, esitäytetty ruisku;10 x 0.5 ml;annos;;ihmisen papilloomavirus (tyyppi 16, 18) -rokote;;1;0;0;1;2026-05-18
 062525;062525;158365;Topimax;100 mg;tabletti, kalvopäällysteinen;60;kpl;;topiramaatti;1484;1;0;0;1;2026-05-15
 062537;062537;179389;Ubroseal vet;2.6 g;intramammaarisuspensio;120 x 4 g;g;;Muut vetimien ja utareiden hoitoon tarkoitetut valmisteet;;0;1;1;1;
@@ -12667,7 +12667,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 583967;583967;174023;Clariscan;0.5 mmol/ml;injektioneste, liuos;10 x 20 ml;ml;;gadoteerihappo;;1;0;1;1;
 584017;584017;200476;Buprenorphine Sandoz;40 mikrog/tunti;depotlaastari;4;kpl;;buprenorfiini;2432;1;0;1;1;
 584075;584075;195851;Zolgensma;2 x 10exp13 vektorigenomia/ml;infuusioneste, liuos;10 x 8.3 ml;kpl;;onasemnogeeniabeparvoveekki;;1;0;1;1;
-584145;584145;231456;CAMCEVI;42 mg;Injektioneste, depotsuspensio, esitäytetty ruisku;42 mg;kpl;;;;1;0;0;1;
+584145;584145;231456;CAMCEVI;42 mg;Injektioneste, depotsuspensio, esitäytetty ruisku;42 mg;kpl;;leuproreliini;;1;0;0;1;
 584173;584173;169774;Bisoprolol Accord;5 mg;tabletti, kalvopäällysteinen;100;kpl;;bisoprololi;0081;1;0;1;1;
 584211;462238;178195;Tadalafil Sandoz;5 mg;tabletti, kalvopäällysteinen;28 x 1;kpl;;tadalafiili;1549;1;0;0;0;2026-10-15
 584262;570961;187956;Ovaleap;450 IU / 0.75 ml;injektioneste, liuos;0.75 ml;kpl;;follitropiini alfa;;1;0;1;0;
@@ -12971,7 +12971,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 596229;596229;175044;Wakix;4.5 mg;tabletti, kalvopäällysteinen;30;kpl;;pitolisantti;2567;1;0;1;1;
 596277;596277;139412;Ropinirol Orion;2 mg;depottabletti;84;kpl;;ropiniroli;1229;1;0;1;1;
 596375;596375;222528;Tuyory;162 mg;injektioneste, liuos, esitäytetty ruisku;4 x 0.9 ml;ml;Injektioneula;tosilitsumabi;2960;1;0;1;1;
-596390;596390;200446;Fencovis RCE vet;;injektioneste, suspensio;10 x 1 annos;annos;;inactivated Bovine rotavirus vaccine + inactivated Bovine coronavirus vaccine + inactivated Escherichia;;0;1;1;1;
+596390;596390;200446;Fencovis RCE vet;;injektioneste, suspensio;10 x 2 ml;ml;;inactivated Bovine rotavirus vaccine + inactivated Bovine coronavirus vaccine + inactivated Escherichia;;0;1;1;1;
 596557;596557;154674;Profast;10 mg/ml;injektio/infuusioneste, emulsio;10 x 50 ml;ml;;propofoli;1826;1;0;1;1;
 596628;596628;201475;CAMZYOS;2.5 mg;kapseli, kova;28;kpl;;mavakamteeni;;1;0;1;1;
 596655;596655;158647;Sporanox;100 mg;kapseli, kova;28;kpl;;itrakonatsoli;1344;1;0;1;1;
