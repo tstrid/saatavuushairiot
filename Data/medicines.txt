@@ -4645,7 +4645,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 130508;130508;98177;Revertor vet;5 mg/ml;injektioneste, liuos;5 x 10 ml;ml;;Atipametsoli;;0;1;1;1;
 130550;130550;125023;Kestox;20 mg;tabletti, kalvopäällysteinen;100;kpl;;ebastiini;1208;1;0;1;1;
 130577;130577;177179;Lacosamide Accord;150 mg;tabletti, kalvopäällysteinen;56;kpl;;lakosamidi;;1;0;0;1;2026-06-15
-130596;161488;112659;Champix;0.5 mg + 1 mg;tabletti, kalvopäällysteinen;11 + 42;kpl;;varenikliini;1935;1;0;1;0;
+130596;161488;112659;Champix;0.5 mg + 1 mg;tabletti, kalvopäällysteinen;11 (0.5 mg) + 42 (1 mg);kpl;;varenikliini;1935;1;0;1;0;
 130636;130636;187494;Blincyto;38.5 mikrog;kuiva-aine välikonsentraatiksi ja liuos infuusionestettä varten, liuos;38.5 mikrog + 10 ml;kpl;;blinatumomabi;2163;1;0;1;1;
 130648;130648;228693;Myfenax;500 mg;tabletti, kalvopäällysteinen;100;kpl;;mykofenolihappo;1068;1;0;1;1;
 130689;130689;190875;Ovestin;1 mg/g;emätinemulsiovoide;15 g;g;;estrioli;1533;1;0;1;1;
@@ -5592,7 +5592,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 161462;161462;86261;Amloratio;5 mg;tabletti;30;kpl;;amlodipiini;0565;1;0;1;1;
 161473;161473;86269;Amloratio;5 mg;tabletti;100;kpl;;amlodipiini;0565;1;0;1;1;
 161484;161484;86277;Amloratio;10 mg;tabletti;30;kpl;;amlodipiini;0566;1;0;1;1;
-161488;161488;112659;Champix;0.5 mg + 1 mg;tabletti, kalvopäällysteinen;11 + 42;kpl;;varenikliini;1935;1;0;1;1;
+161488;161488;112659;Champix;0.5 mg + 1 mg;tabletti, kalvopäällysteinen;11 (0.5 mg) + 42 (1 mg);kpl;;varenikliini;1935;1;0;1;1;
 161495;161495;86285;Amloratio;10 mg;tabletti;100;kpl;;amlodipiini;0566;1;0;1;1;
 161547;161547;19098;Aromasin;25 mg;tabletti, päällystetty;100;kpl;;eksemestaani;1187;1;0;0;1;2026-09-01
 161554;161554;4871;Orbenin retard vet;500 mg;intramammaarisuspensio;4 x 3 g;kpl;;Kloksasilliini;;0;1;1;1;

@@ -1,5 +1,5 @@
 {
-  "fimeaSourceDate": "2026-12-16",
+  "fimeaSourceDate": "2026-12-17",
   "records": [
     {
       "atcCode": "",
@@ -103328,7 +103328,7 @@
       "name": "Champix",
       "number": "130596",
       "packageIdentifier": "112659",
-      "packageSize": "11 + 42",
+      "packageSize": "11 (0.5 mg) + 42 (1 mg)",
       "prescriptionStatus": "",
       "shortageCovered": true,
       "strength": "0.5 mg + 1 mg",
@@ -124228,7 +124228,7 @@
       "name": "Champix",
       "number": "161488",
       "packageIdentifier": "112659",
-      "packageSize": "11 + 42",
+      "packageSize": "11 (0.5 mg) + 42 (1 mg)",
       "prescriptionStatus": "1",
       "shortageCovered": true,
       "strength": "0.5 mg + 1 mg",
