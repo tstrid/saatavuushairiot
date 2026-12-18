@@ -4245,7 +4245,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 116591;116591;231097;Jinarc;30 mg + 60 mg;tabletti;56 (28 + 28);kpl;;tolvaptaani;;1;0;1;1;
 116634;116634;9724;Iomeron;350 mg I/ml;injektioneste, liuos;10 x 50 ml;ml;;jomeproli;;1;0;1;1;
 116669;116669;193894;Exelon;13.3 mg / 24 tuntia;depotlaastari;90;kpl;;rivastigmiini;1687;1;0;1;1;
-116694;116694;109493;Toviaz;4 mg;depottabletti;84;kpl;;fesoterodiini;2514;1;0;1;1;2027-01-07
+116694;116694;109493;Toviaz;4 mg;depottabletti;84;kpl;;fesoterodiini;2514;1;0;0;1;2026-12-16
 116705;116705;82826;Toviaz;4 mg;depottabletti;28;kpl;;fesoterodiini;2514;1;0;1;1;
 116716;116716;82831;Toviaz;8 mg;depottabletti;28;kpl;;fesoterodiini;2515;1;0;1;1;
 116727;116727;109494;Toviaz;8 mg;depottabletti;84;kpl;;fesoterodiini;2515;1;0;1;1;2027-01-08
@@ -11242,7 +11242,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 532960;532960;3302;Tenox;20 mg;tabletti;100;kpl;;tematsepaami;;1;0;0;1;2026-04-01
 532983;532983;31223;Glucos Baxter Viaflo;50 mg/ml;infuusioneste, liuos;10 x 1000 ml;ml;;hiilihydraatit;;1;0;1;1;
 532989;532989;189932;Azacitidine SUN;25 mg/ml;injektiokuiva-aine, suspensiota varten;100 mg;ml;;atsasitidiini;2254;1;0;1;1;
-533114;533114;203985;Beyfortus;50 mg;injektioneste, liuos, esitäytetty ruisku;0.5 ml;kpl;;nirsevimabi;3067;1;0;1;1;
+533114;533114;203986;Beyfortus;50 mg;injektioneste, liuos, esitäytetty ruisku;0.5 ml;kpl;;nirsevimabi;3067;1;0;0;1;2026-12-16
 533143;533143;192906;Ferinject;50 mg Fe / ml;Injektio-/infuusioneste, dispersio;5 x 10 ml;ml;;Rauta, parenteraaliset valmisteet;2274;1;0;1;1;
 533147;533147;172800;Afstyla;3000 IU;injektiokuiva-aine ja liuotin, liuosta varten;3000 IU + 5 ml;kpl;;hyytymistekijä VIII;;1;0;1;1;
 533150;533150;155630;Kestox;10 mg;tabletti, kalvopäällysteinen;10;kpl;;ebastiini;1207;1;0;1;1;
@@ -12884,7 +12884,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 592937;592937;184896;Medithyrox;200 mikrog;tabletti;100;kpl;;levotyroksiininatrium;;1;0;1;1;
 592940;592940;145887;Kaliumjodidi G.L.Pharma;65 mg;tabletti;10;kpl;;kaliumjodidi;;1;0;1;1;
 592961;592961;184649;Cinacalcet Stada;90 mg;tabletti, kalvopäällysteinen;28 x 1;kpl;;sinakalseetti;1658;1;0;1;1;
-592986;592986;203993;Beyfortus;100 mg;injektioneste, liuos, esitäytetty ruisku;1 ml;kpl;;nirsevimabi;3068;1;0;1;1;
+592986;592986;203994;Beyfortus;100 mg;injektioneste, liuos, esitäytetty ruisku;1 ml;kpl;;nirsevimabi;3068;1;0;0;1;2026-12-16
 593028;593028;203661;Rivaroxaban Grindeks;15 mg;tabletti, kalvopäällysteinen;98;kpl;;rivaroksabaani;2405;1;0;0;1;
 593121;593121;180431;Triumeq;50 mg / 600 mg / 300 mg;tabletti, kalvopäällysteinen;30;kpl;;lamivudiini, abakaviiri ja dolutegraviiri;1612;1;0;1;1;
 593175;593175;11921;Buspiron ratiopharm;5 mg;tabletti;100;kpl;;buspironi;0368;1;0;1;1;
