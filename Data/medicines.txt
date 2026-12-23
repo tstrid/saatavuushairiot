@@ -2971,8 +2971,8 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 077468;077468;212759;Emblaveo;1.5 g / 0.5 g;kuiva-aine välikonsentraatiksi infuusionestettä varten, liuos;10;kpl;;atstreonaami ja beetalaktamaasin estäjä;;1;0;1;1;
 077471;077471;196058;Sitagliptin Glenmark;100 mg;tabletti, kalvopäällysteinen;28;kpl;;sitagliptiini;0901;1;0;1;1;
 077493;077493;203270;Dimethyl fumarate STADA;240 mg;enterokapseli, kova;56 x 1;kpl;;dimetyylifumaraatti;2108;1;0;1;1;
-077562;077562;105972;Ceftazidim Fresenius Kabi;1000 mg;injektiokuiva-aine, liuosta varten;10 x 1000 mg;kpl;;keftatsidiimi;1850;1;0;1;1;
-077573;077573;105974;Ceftazidim Fresenius Kabi;2000 mg;injektio-/infuusiokuiva-aine liuosta varten;10 x 2000 mg;kpl;;keftatsidiimi;1851;1;0;1;1;
+077562;077562;105972;Ceftazidim Fresenius Kabi;1000 mg;injektiokuiva-aine, liuosta varten;10 x 1 g;kpl;;keftatsidiimi;1850;1;0;1;1;
+077573;077573;105974;Ceftazidim Fresenius Kabi;2000 mg;injektio-/infuusiokuiva-aine liuosta varten;10 x 2 g;kpl;;keftatsidiimi;1851;1;0;1;1;
 077592;077592;180277;Everolimus Viatris;5 mg;tabletti;30;kpl;;everolimuusi;1992;1;0;1;1;
 077606;077606;83311;Medikinet;5 mg;tabletti;30;kpl;;metyylifenidaatti;;1;0;1;1;
 077608;077608;188382;Ticagrelor Stada;60 mg;tabletti, kalvopäällysteinen;56 x 1;kpl;;tikagrelori;2463;1;0;1;1;
@@ -3894,7 +3894,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 105378;105378;172628;Baycoxine vet;50 mg/ml;oraalisuspensio;250 ml;ml;;toltratsuriili;;0;1;1;1;
 105389;105389;201384;Natriumklorid Abboxia;500 mg;tabletti, kalvopäällysteinen;100;kpl;;natriumkloridi;2668;1;0;1;1;
 105402;105402;132944;Mitoxantron Ebewe;2 mg/ml;infuusiokonsentraatti, liuosta varten;5 x 10 ml;ml;;mitoksantroni;;1;0;1;1;
-105443;105443;194169;OKEDI;75 mg;injektiokuiva-aine ja liuotin, depotsuspensiota varten;75 mg + 0.383 ml;kpl;;risperidoni;;1;0;1;1;
+105443;105443;194169;OKEDI;75 mg;injektiokuiva-aine ja liuotin, depotsuspensiota varten;75 mg + 0.383 ml;kpl;Injektioneula;risperidoni;;1;0;1;1;
 105459;105459;188804;Panacod;500 mg / 30 mg;poretabletti;20;kpl;;kodeiini ja parasetamoli;1351;1;0;1;1;
 105470;105470;158258;GANFORT;0.3 mg/ml + 5 mg/ml;silmätipat, liuos, kerta-annospakkaus;30 x 0.4 ml;ml;;timololi, yhdistelmävalmisteet;2606;1;0;1;1;2026-12-31
 105494;105494;5237;Aqua Sterilisata Braun;;infuusioneste, liuos;10 x 500 ml;ml;;Liuottimet ja laimentimet, sis. huuhteluliuokset;3168;1;0;1;1;
@@ -6427,7 +6427,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 189514;189514;1051;Depo-Medrol;40 mg/ml;injektioneste, suspensio;2 ml;ml;;metyyliprednisoloni;2786;1;0;1;1;
 189522;189522;1053;Depo-Medrol;40 mg/ml;injektioneste, suspensio;1 ml;ml;;metyyliprednisoloni;2786;1;0;1;1;
 189534;189534;164769;Duloxetin Stada;30 mg;enterokapseli, kova;98;kpl;;duloksetiini;0649;1;0;1;1;
-189546;189546;206564;Alutard SQ Siitepölyt;;injektioneste, suspensio;5 ml;ml;;puiden siitepölyt;2653;1;0;1;1;
+189546;189546;210826;Alutard SQ Siitepölyt;;injektioneste, suspensio;5 ml;ml;;puiden siitepölyt;2653;1;0;1;1;
 189611;189611;170863;Clopidogrel Stada;75 mg;tabletti, kalvopäällysteinen;300;kpl;;klopidogreeli;0821;1;0;0;1;
 189646;189646;180307;Baclofen Sintetica;2 mg/ml;infuusioneste, liuos;5 x 5 ml;ml;;baklofeeni;;1;0;1;1;
 189691;189691;145779;Zolt;15 mg;enterokapseli, kova;14;kpl;;lansopratsoli;0012;1;0;1;1;
@@ -10162,7 +10162,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 492324;492324;102629;Zanipress;10 mg / 10 mg;tabletti, kalvopäällysteinen;98;kpl;;enalapriili ja lerkanidipiini;1448;1;0;1;1;
 492377;492377;145138;Bosulif;500 mg;tabletti, kalvopäällysteinen;28;kpl;;bosutinibi;2839;1;0;1;1;
 492411;492411;19292;Avelox;400 mg;tabletti, kalvopäällysteinen;10;kpl;;moksifloksasiini;;1;0;0;1;2024-05-30
-492490;492490;194170;OKEDI;100 mg;injektiokuiva-aine ja liuotin, depotsuspensiota varten;100 mg + 0.490 ml;kpl;;risperidoni;;1;0;1;1;
+492490;492490;194170;OKEDI;100 mg;injektiokuiva-aine ja liuotin, depotsuspensiota varten;100 mg + 0.490 ml;kpl;Injektioneula;risperidoni;;1;0;1;1;
 492503;492503;198878;Ontozry;200 mg;tabletti, kalvopäällysteinen;28;kpl;;senobamaatti;2894;1;0;1;1;
 492529;492529;154858;Melovem;30 mg/ml;injektioneste, liuos;50 ml;ml;;Meloksikaami;;0;1;0;1;2026-11-15
 492634;492634;83507;Amlodipin Sandoz;5 mg;tabletti;100;kpl;;amlodipiini;0565;1;0;1;1;

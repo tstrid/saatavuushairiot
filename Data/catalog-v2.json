@@ -1,5 +1,5 @@
 {
-  "fimeaSourceDate": "2026-12-22",
+  "fimeaSourceDate": "2026-12-23",
   "records": [
     {
       "atcCode": "",
@@ -66456,7 +66456,7 @@
       "name": "Ceftazidim Fresenius Kabi",
       "number": "077562",
       "packageIdentifier": "105972",
-      "packageSize": "10 x 1000 mg",
+      "packageSize": "10 x 1 g",
       "prescriptionStatus": "1",
       "shortageCovered": true,
       "strength": "1000 mg",
@@ -66478,7 +66478,7 @@
       "name": "Ceftazidim Fresenius Kabi",
       "number": "077573",
       "packageIdentifier": "105974",
-      "packageSize": "10 x 2000 mg",
+      "packageSize": "10 x 2 g",
       "prescriptionStatus": "1",
       "shortageCovered": true,
       "strength": "2000 mg",
@@ -86750,7 +86750,7 @@
     {
       "atcCode": "risperidoni",
       "currentNumber": "105443",
-      "device": "",
+      "device": "Injektioneula",
       "dosageForm": "injektiokuiva-aine ja liuotin, depotsuspensiota varten",
       "identifierType": "1",
       "isCurrent": true,
@@ -142663,7 +142663,7 @@
       "marketRemovalDate": "",
       "name": "Alutard SQ Siitepölyt",
       "number": "189546",
-      "packageIdentifier": "206564",
+      "packageIdentifier": "210826",
       "packageSize": "5 ml",
       "prescriptionStatus": "1",
       "shortageCovered": true,
@@ -225152,7 +225152,7 @@
     {
       "atcCode": "risperidoni",
       "currentNumber": "492490",
-      "device": "",
+      "device": "Injektioneula",
       "dosageForm": "injektiokuiva-aine ja liuotin, depotsuspensiota varten",
       "identifierType": "1",
       "isCurrent": true,
