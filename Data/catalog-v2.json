@@ -1,5 +1,5 @@
 {
-  "fimeaSourceDate": "2026-12-23",
+  "fimeaSourceDate": "2026-12-24",
   "records": [
     {
       "atcCode": "",
@@ -131278,8 +131278,8 @@
     {
       "atcCode": "leuproreliini",
       "currentNumber": "172868",
-      "device": "",
-      "dosageForm": "Injektioneste, depotsuspensio, esitäytetty ruisku",
+      "device": "Injektioneula",
+      "dosageForm": "injektioneste, depotsuspensio",
       "identifierType": "1",
       "isCurrent": true,
       "isHumanMedicine": true,
@@ -156886,8 +156886,8 @@
     {
       "atcCode": "leuproreliini",
       "currentNumber": "384286",
-      "device": "",
-      "dosageForm": "Injektioneste, depotsuspensio, esitäytetty ruisku",
+      "device": "Injektioneula",
+      "dosageForm": "injektioneste, depotsuspensio",
       "identifierType": "1",
       "isCurrent": true,
       "isHumanMedicine": true,
@@ -280504,8 +280504,8 @@
     {
       "atcCode": "leuproreliini",
       "currentNumber": "584145",
-      "device": "",
-      "dosageForm": "Injektioneste, depotsuspensio, esitäytetty ruisku",
+      "device": "Injektioneula",
+      "dosageForm": "injektioneste, depotsuspensio",
       "identifierType": "1",
       "isCurrent": true,
       "isHumanMedicine": true,

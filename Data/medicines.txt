@@ -5912,7 +5912,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 172731;172731;180930;Lynparza;150 mg;tabletti, kalvopäällysteinen;56;kpl;;olaparibi;2650;1;0;1;1;
 172753;172753;191831;Rivaroxaban Accord;10 mg;tabletti, kalvopäällysteinen;100;kpl;;rivaroksabaani;1345;1;0;1;1;
 172851;172851;200097;Biktarvy;50 mg / 200 mg / 25 mg;tabletti, kalvopäällysteinen;30;kpl;;emtrisitabiini, tenofoviirialafenamidi ja biktegraviiri;2253;1;0;0;1;
-172868;172868;222081;CAMCEVI;21 mg;Injektioneste, depotsuspensio, esitäytetty ruisku;21 mg;kpl;;leuproreliini;;1;0;0;1;
+172868;172868;222081;CAMCEVI;21 mg;injektioneste, depotsuspensio;21 mg;kpl;Injektioneula;leuproreliini;;1;0;0;1;
 172877;172877;192276;Pemetrexed EVER Pharma;25 mg/ml;infuusiokonsentraatti, liuosta varten;4 ml;ml;;pemetreksedi;1903;1;0;0;1;2026-02-01
 172881;172881;121885;Norditropin Flexpro;15 mg / 1.5 ml;injektioneste, liuos, esitäytetty kynä;1.5 ml;kpl;;somatropiini;;1;0;1;1;
 172886;172886;86975;Ramipril Hexal;2.5 mg;tabletti;500;kpl;;ramipriili;0108;1;0;1;1;
@@ -7071,7 +7071,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 384211;384211;141156;Tyverb;250 mg;tabletti, kalvopäällysteinen;70;kpl;;lapatinibi;1357;1;0;1;1;
 384228;384228;183896;Nobilis CAV P4 Vet.;;kuiva-aine, kylmäkuivattu, ja liuotin, injektionestettä varten, suspensio;10 x 1000 annosta;annosta;;Sinisiipitauti -rokote;;0;1;1;1;
 384253;384253;179835;Enoxaparin Becat;4000 IU (40 mg) / 0.4 ml;injektioneste, liuos, esitäytetty ruisku;10 x 0.4 ml;kpl;;enoksapariini;2828;1;0;1;1;
-384286;384286;195017;CAMCEVI;42 mg;Injektioneste, depotsuspensio, esitäytetty ruisku;42 mg;kpl;;leuproreliini;;1;0;1;1;
+384286;384286;195017;CAMCEVI;42 mg;injektioneste, depotsuspensio;42 mg;kpl;Injektioneula;leuproreliini;;1;0;1;1;
 384390;384390;217713;Rybrevant;1600 mg;injektioneste, liuos;10 ml;kpl;;amivantamabi;;1;0;1;1;
 384407;384407;184275;Penomax;200 mg;tabletti, kalvopäällysteinen;9;kpl;;pivmesillinaami;1003;1;0;1;1;
 384410;384410;115706;Ramipril Orion;5 mg;tabletti;100;kpl;;ramipriili;0109;1;0;1;1;
@@ -12671,7 +12671,7 @@ VNRNRO;NYKYINEN_VNRNRO;PAKKAUSTUNNUS;LAAKENIMI;VAHVUUS;LAAKEMUOTONIMI;PAKKAUSKOK
 583967;583967;174023;Clariscan;0.5 mmol/ml;injektioneste, liuos;10 x 20 ml;ml;;gadoteerihappo;;1;0;1;1;
 584017;584017;200476;Buprenorphine Sandoz;40 mikrog/tunti;depotlaastari;4;kpl;;buprenorfiini;2432;1;0;1;1;
 584075;584075;195851;Zolgensma;2 x 10exp13 vektorigenomia/ml;infuusioneste, liuos;10 x 8.3 ml;kpl;;onasemnogeeniabeparvoveekki;;1;0;1;1;
-584145;584145;231456;CAMCEVI;42 mg;Injektioneste, depotsuspensio, esitäytetty ruisku;42 mg;kpl;;leuproreliini;;1;0;0;1;
+584145;584145;231456;CAMCEVI;42 mg;injektioneste, depotsuspensio;42 mg;kpl;Injektioneula;leuproreliini;;1;0;0;1;
 584173;584173;169774;Bisoprolol Accord;5 mg;tabletti, kalvopäällysteinen;100;kpl;;bisoprololi;0081;1;0;1;1;
 584211;462238;178195;Tadalafil Sandoz;5 mg;tabletti, kalvopäällysteinen;28 x 1;kpl;;tadalafiili;1549;1;0;0;0;2026-10-15
 584262;570961;187956;Ovaleap;450 IU / 0.75 ml;injektioneste, liuos;0.75 ml;kpl;;follitropiini alfa;;1;0;1;0;
